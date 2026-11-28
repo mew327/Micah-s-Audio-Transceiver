@@ -1,0 +1,37 @@
+RECEIVER V3 CAPACITOR REPLACEMENTS — 2026-11-28
+
+C1: GRM188R71A105KA61D -> TDK C1608X7R1C105KT000N.
+Nominal1 uF,10%,X7R,0603 retained. Rated voltage increased10 V ->16 V.
+Body1.60+/-0.10 x0.80+/-0.10 x0.80+/-0.10 mm; maximum height0.90 mm.
+Existing stock0603 copper/mask/paste and VREF wiring retained. Manufacturer
+product page reports Production for engineering code C1608X7R1C105K080AC
+and identifies delivered codes as C1608X7R1C105KT****. TDK's ordering-code
+PCN row265,PDF page10, explicitly maps that engineering code to the
+Production(Active) delivered MPN C1608X7R1C105KT000N. This avoids the10 V
+candidate's not-for-new-design status. Some distributors retain the
+engineering code as their displayed alias; supplier must confirm actual code.
+Sources:
+https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1C105K080AC
+https://media.digikey.com/pdf/PCNs/TDK/PCN_01102020.pdf
+https://www.digikey.com/en/products/detail/tdk/C1608X7R1C105K080AC/634395
+
+C2/C4/C6/C8/C21: GRM188R71H104KA93D -> GRM188R72A104KA35D.
+Nominal100 nF,10%,X7R,0603 retained. Rated voltage increased50 V ->100 V.
+Manufacturer drawing gives1.6+/-0.1 x0.8+/-0.1 x0.8+/-0.1 mm, same maximum
+height0.9 mm. Package codeD is180 mm paper tape; cut tape is available.
+Manufacturer sheet visually checked; distributor lists Active/in-stock.
+Existing lands, placements and nominal decoupling values retained. Increased
+voltage rating is not a claim of zero DC-bias/temperature/aging dependence.
+Sources:
+https://media.digikey.com/pdf/Data%20Sheets/Murata%20PDFs/GRM188R72A104KA35.pdf
+https://www.digikey.com/en/products/detail/murata-electronics/GRM188R72A104KA35D/702826
+
+Original two obsolete purchasing lines are removed from the current matched
+v3 and purchasing BOM. The budget remains approximately USD29 for fitted
+components, USD39 with battery, excluding fabrication/assembly/other costs.
+Listed prices and supplier inventory are not reserved or an accepted quote.
+
+Primary dimensional/ordering evidence is saved in References/. TDK's curve
+PDF download was blocked; the primary product specification and exact order
+code mapping, not an unreviewed characteristic graph, support this selection.
+No numerical effective-capacitance minimum is claimed from a voltage label.

@@ -1,0 +1,83 @@
+RECEIVER V3 — ENGINEERING REVIEW PACKAGE — NOT RELEASED FOR ORDER
+2026-11-28 — BOM/C18/C19 revision
+
+Board outline:77 x65mm, actual Edge.Cuts includes intentional left J2 notch.
+Four copper layers:F.Cu / In1.Cu / In2.Cu / B.Cu. In1/B are ground planes,
+with documented RF/HFXO exceptions; In2 carries signals and local power.
+
+USER-SELECTED CUSTOM CONSTRUCTION (REQUEST, NOT SUPPLIER ACCEPTANCE)
+Keep nominal finished thickness1.60mm. Model:35um copper each layer,
+90um pressed F.Cu–In1 dielectric,1.260mm core,90um In2–B dielectric,
+nominal10um solder mask each face. Arithmetic total1.600mm.
+Request maximum pressed outer dielectric95um, to remain below Nordic's
+100um guidance. Supplier must confirm achievable material/tolerance/copper,
+finished thickness convention and actual dielectric constants before order.
+Outer Dk4.3 in KiCad is a modeling target, not a verified laminate property.
+Do not substitute a standard thicker-prepreg stackup without RF reassessment.
+
+RF FEED
+New C27-to-AE1 feed is0.15mm F.Cu,45-degree bends, no signal vias.
+Finite-thickness Hammerstad/Jensen estimate50.10ohm uses h90um,Cu35um,
+Dk4.3, uncoated isolated microstrip. Actual mask, ground-tab proximity,
+component transitions, glass weave and manufacturing tolerances are omitted.
+Confirm nominal50ohm with supplier on actual construction before release;
+regenerate widths and review RF/DRC if construction changes. This model is
+not a controlled-impedance certification or antenna matching measurement.
+The0.20mm general track minimum is retained by project custom rule;
+only antenna RF net permits0.15mm. Hole-clearance rule remains0.25mm.
+
+HOLES / SOLDERING
+Use separate PTH and NPTH Excellon files; preserve routed shell slots and
+J2 embedded outline notch. Do not plate NPTH locating holes.
+All ordinary board vias tented on both faces unless overlapped by an
+intentional exposed solder land. A mask setting alone cannot seal such
+an exposed-pad hole.
+Request resin fill and copper cap/planarization for25 exposed-pad holes:
+16 existing U1 holes +5 U2 holes +4 U4 holes, finished drill0.20mm.
+Coordinates and attribution are in Filled_Capped_Holes.csv, same absolute
+coordinate convention as drill files (CSV Y positive downward; Excellon
+Y negative for this export). Supplier must reconcile orientation explicitly.
+Quote this process; DO NOT silently substitute unfilled open holes under paste.
+Other vias are ordinary tented through holes. C25 three special-return vias
+are0.55mm copper/0.25mm drill; do not fill/remove or tie them into inner GND.
+Minimum modeled via annulus0.15mm; native DRC annulus constraint updated.
+
+U2/U4 paste follows TI example apertures for nominal0.125mm stencil:
+U2 four0.94mm openings (~80% EP coverage), U4 two1.13x0.89mm openings
+(~84%). Confirm stencil/reflow process with assembler. U1 retains standard
+segmented paste. Use filled/capped holes to control wicking.
+J4 ground lands A1/B12 and A12/B1 share two physical lands. Bodyward end
+trimmed70um:0.60x1.08mm, centers shifted35um away from locating holes.
+Rear fillet edge, land width, all peg/slot positions and board-edge datum
+are retained. This is an intentional deviation from GCT's1.15mm land length;
+assembler should review the custom land drawing, not substitute stock footprint.
+J2 custom library preserves the reviewed left-exit notch and original lands.
+
+RELEASE HOLDS
+1 Supplier acceptance of requested stackup/impedance/fill-cap/stencil process.
+2 Use BOM_Purchasing.csv:59 fitted components/40 unique exact MPNs.
+  C27/C28 are initial DNP; AE1 is printed copper. No substitutions without
+  review. Supplier stock/lot and incoming markings still require checks.
+  C18=10uF50V0805, C19=22uF25V0805; typical bias curves reviewed,
+  effective minima over temperature/aging remain prototype qualification.
+3 Battery connector polarity, enclosure/cable/pack retention clearance checked
+  against physical parts/print. Nominal pack size alone is insufficient.
+AFTER FIRST PROTOTYPE ASSEMBLY: RF/hardware/charging/audio validation.
+No runtime/range/latency performance is established by routing, model,
+ERC or DRC. These bench tests are not prerequisites to ordering the
+first prototype; accept that the prototype may require a revision.
+
+No manufacturing order, assembly upload, email or other message was sent.
+
+BOM REVISION / ASSEMBLY
+Use only the regenerated files in this package, not the preceding review ZIP.
+C18 center154.2,161.3mm,-90deg; C19 center151.2,161.3mm,180deg.
+Both now use stock0805 copper/mask/paste lands. Values match schematic.
+Shared tented GND via152.4,162.8mm,0.60/0.30mm; obsolete C19 via removed.
+DNP C27/C28: leave unpopulated and omit solder-paste deposits at these
+positions in the assembler stencil job; retain their copper/mask lands for
+possible hand tuning. Native paste output is a design layer, not an approved
+assembler stencil job. Review orientation/polarity for all polarized parts.
+Placement CSV is native KiCad mm, absolute X positive / Y negative, top side;
+assembler must map rotations to its component library. Do not assume that
+KiCad rotation0 equals every supplier machine rotation0.

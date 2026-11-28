@@ -1,0 +1,405 @@
+{
+  "via_count": 95,
+  "minimum_via_annulus_mm": 0.15,
+  "c25": [
+    {
+      "xy": [
+        106.244,
+        117.712
+      ],
+      "diameter": 0.55,
+      "drill": 0.25,
+      "fill_contact_samples": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        118.312
+      ],
+      "diameter": 0.55,
+      "drill": 0.25,
+      "fill_contact_samples": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        117.112
+      ],
+      "diameter": 0.55,
+      "drill": 0.25,
+      "fill_contact_samples": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    }
+  ],
+  "thermal": [
+    {
+      "ref": "U2",
+      "xy": [
+        135.0,
+        115.7
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        135.0,
+        116.5
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        135.0,
+        114.9
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        134.2,
+        115.7
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        135.8,
+        115.7
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    },
+    {
+      "ref": "U4",
+      "xy": [
+        139.0,
+        161.35
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    },
+    {
+      "ref": "U4",
+      "xy": [
+        139.0,
+        160.85
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "adaptation": "Shifted0.20mm inward from TI example position to clear existing In2 USB supply; TI example optional positions, local DRC required.",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    },
+    {
+      "ref": "U4",
+      "xy": [
+        138.25,
+        161.0
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    },
+    {
+      "ref": "U4",
+      "xy": [
+        139.75,
+        161.0
+      ],
+      "diameter": 0.5,
+      "drill": 0.2,
+      "process": "resin filled and copper capped; include with U1 existing thermal holes in assembly quote",
+      "ground_fill_contact_samples": {
+        "In1.Cu": 24,
+        "B.Cu": 24
+      }
+    }
+  ],
+  "antenna": {
+    "In1.Cu_fill_hits_above_baseline": 0,
+    "B.Cu_fill_hits_above_baseline": 0
+  },
+  "holes_under_ep": [
+    {
+      "ref": "U1",
+      "xy": [
+        105.636,
+        127.178
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        106.836,
+        127.178
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        108.036,
+        127.178
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        109.236,
+        127.178
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        105.636,
+        125.978
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        106.836,
+        125.978
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        108.036,
+        125.978
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        109.236,
+        125.978
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        105.636,
+        124.778
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        106.836,
+        124.778
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        108.036,
+        124.778
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        109.236,
+        124.778
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        105.636,
+        123.578
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        106.836,
+        123.578
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        108.036,
+        123.578
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U1",
+      "xy": [
+        109.236,
+        123.578
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        135.0,
+        115.7
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        135.0,
+        116.5
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        135.0,
+        114.9
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        134.2,
+        115.7
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U2",
+      "xy": [
+        135.8,
+        115.7
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U4",
+      "xy": [
+        139.0,
+        161.35
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U4",
+      "xy": [
+        139.0,
+        160.85
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U4",
+      "xy": [
+        138.25,
+        161.0
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    },
+    {
+      "ref": "U4",
+      "xy": [
+        139.75,
+        161.0
+      ],
+      "drill_mm": 0.2,
+      "process": "resin filled/copper capped"
+    }
+  ]
+}

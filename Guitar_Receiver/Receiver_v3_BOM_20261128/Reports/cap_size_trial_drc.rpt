@@ -1,0 +1,46 @@
+** Drc report for Guitar_Receiver_v3.kicad_pcb **
+** Created on 2026-11-28T12:33:48 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 7 DRC violations **
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.0750 mm)
+    Local override; error
+    @(148.0000 mm, 158.7500 mm): Track [+3V3] on F.Cu, length 3.2500 mm
+    @(149.2000 mm, 157.0500 mm): Pad 1 [GND] of C19 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.0750 mm)
+    Local override; error
+    @(149.2000 mm, 158.9500 mm): Pad 2 [/VBAT] of C19 on F.Cu
+    @(147.5000 mm, 159.2500 mm): Track [+3V3] on F.Cu, length 0.7071 mm
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(149.2000 mm, 158.0000 mm): Footprint C19
+    @(152.0000 mm, 158.0000 mm): Footprint U3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(152.0000 mm, 158.0000 mm): Footprint U3
+    @(154.8000 mm, 158.0000 mm): Footprint C18
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(154.8000 mm, 158.0000 mm): Footprint C18
+    @(161.0000 mm, 161.3250 mm): Footprint J4
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(147.6070 mm, 157.9080 mm): Reference field of C19
+    @(148.4650 mm, 157.7387 mm): Segment of C19 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.6070 mm, 157.9080 mm): Reference field of C19
+    @(149.2000 mm, 157.0500 mm): Pad 1 [GND] of C19 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

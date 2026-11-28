@@ -1,0 +1,14 @@
+{
+  "murata_mlcc": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+  "murata_ind": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-ind-s-2602.ashx?cvid=20260515010000000000&la=en-gb",
+  "nordic_ref": "https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/chapters/ref_circuitry.html-concept_refcircuit_config_1",
+  "microchip": "https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf",
+  "ti_reg": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+  "ti_codec": "https://www.ti.com/lit/ds/symlink/tac5112.pdf",
+  "sitime": "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet",
+  "jst": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+  "samtec": "https://suddendocs.samtec.com/catalog_english/ftsh_th.pdf",
+  "gct": "https://gct.co/files/drawings/usb4105.pdf",
+  "audiojack": "https://www.sameskydevices.com/product/resource/sj1-352xn.pdf",
+  "kyocera": "https://www.unikeyic.com/media/datasheet/fe/3e/ee0a/fe/7006a66f469f243f06be3fa84a4d768e.pdf"
+}

@@ -1,0 +1,66 @@
+RECEIVER V3 — PROTOTYPE FABRICATION FILES
+2026-11-28
+
+File preparation completed. Ready to submit to PCBWay for a custom-build
+quotation and engineering/CAM review. Not an unconditional production release:
+PCBWay has not yet accepted this board's thin-prepreg/impedance/filled-via
+requirements. Do not order a default standard1.6 mm stackup in their place.
+
+Completed changes
+- C1 replaced by TDK C1608X7R1C105KT000N,1 uF/16 V/X7R/10%/0603.
+  TDK maps this delivered code to engineering alias C1608X7R1C105K080AC.
+- C2/C4/C6/C8/C21 replaced by Murata GRM188R72A104KA35D,
+  100 nF/100 V/X7R/10%/0603. Nominal values and existing lands retained.
+- C27/C28 remain DNP. Four paste-only pads removed in project-local footprints;
+  their copper/mask tuning lands remain. Generated paste has no deposits there.
+- J2 R/S/T plated slots corrected from0.4 x1.4 to0.8 x1.5 mm per the current
+  Same Sky drawing. Copper cross-width increased1.2 ->1.4 mm, yielding at
+  least0.30 mm nominal annular ring. Centres, orientation, locating holes,
+  connector position and left-edge notch retained. These slots now meet the
+  published minimum plated-slot width; connector tolerance needs fab review.
+- U2/U4 reference strokes increased0.12 ->0.15 mm for legibility. Minimum and
+  default silk-text stroke now0.15 mm. No text or component placement moved.
+- ENIG is explicitly recorded in the board stackup metadata and order notes.
+
+Checks
+Native KiCad10.0.7: DRC0 violations,0 unconnected,0 schematic-parity issues;
+ERC0 errors/0 warnings. No DRC exclusions were added and no copper rule was
+relaxed. All existing tracks/vias, schematic wires/labels and placements are
+identical to the preceding installed revision. Only J2 pad/drill geometry and
+the four DNP paste-only pads changed. Board Edge.Cuts unchanged.
+Special C25 returns, thermal-hole schedule and antenna ground checks passed.
+Native ground-fill samples outside J2 unchanged on a0.2 mm grid. Gerber
+raster boundaries show some fracture-seam artifacts; native geometry and
+DRC, rather than raster pixels, establish electrical clearances.
+Gerber copper/mask/paste/outline and native assembly drawing inspected.
+PTH drill report:130 holes including four0.6 mm USB slots and three0.8 mm
+headphone slots. NPTH report:9 holes, unchanged. CPL:59 fitted references.
+
+Package contents
+Receiver_v3_PCBWay_Fabrication_20261128.zip:11 Gerbers/job, separate PTH/NPTH
+drills/maps, IPC-D-356 netlist, filled/capped-hole table, requested stackup and
+mandatory order specification. This is the package for the fabrication quote.
+Receiver_v3_Assembly_Reference_20261128.zip: manufacturing data plus BOM/CPL,
+population information and1:1 assembly drawing. No assembly order submitted.
+Receiver_v3_Prototype_Review_20261128.zip: source, local footprints, evidence,
+validation reports and manufacturing files for project archival/review.
+Manifest SHA256 hashes identify the exact source and all packaged files.
+
+Remaining external decisions/checks
+1 PCBWay must confirm actual custom stackup/material/copper/mask and RF
+  impedance,25 resin-filled/copper-capped/planarized EP holes, connector-hole
+  tolerance and stencil/custom J4 land process before starting production.
+  Online quote/engineering review/chat is sufficient; email is not required.
+  Any requested geometry change must return for design review/new outputs.
+2 User confirmed the actual battery plug polarity and fit are NOT checked.
+  This is not represented as verified in the package. Use the1:1 drawing
+  printed at100% (not fit-to-page), the real pack/connectors and enclosure
+  design to check tolerances, cable routing and retention. Check polarity
+  before power. A printed PCB outline cannot establish connector polarity.
+3 Supplier inventory, exact delivered part codes and final assembly orientation
+  mapping must be confirmed when sourcing. No unreviewed substitutions.
+
+Bench validation follows first prototype assembly. RF range, matching, clocks,
+audio, charging stability, USB inrush, runtime and latency remain unmeasured.
+The first prototype may need a revision. No purchase/message/order/flash/commit
+or push performed. Reload v3 in KiCad before saving an older editor session.

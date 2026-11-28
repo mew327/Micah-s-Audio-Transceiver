@@ -1,0 +1,225 @@
+(footprint "IFA_SWRU120D_GroundedRoot_Prototype"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DRAFT TI SWRU120D geometry. Pad 1 RF feed; pad 2 ground attachment. Net tie. No validated keepout; not fabrication ready.")
+	(property "Reference" "AE1"
+		(at -0.45 1.86 0)
+		(layer "F.SilkS")
+		(uuid "cfb2e22d-187b-4d15-b265-a1e941244b09")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Antenna_Shield"
+		(at 0 4.5 0)
+		(layer "F.Fab")
+		(uuid "d68d7f36-dca3-48df-9d45-68f1e9183140")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6dfdfc6a-986b-466c-9d63-b1d609c66400")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Antenna with extra pin for shielding"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "259cf91a-b798-47df-8938-f423a1a298b1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "Guitar_Receiver.kicad_sch")
+	(attr smd allow_missing_courtyard)
+	(net_tie_pad_groups "1,2")
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd custom
+		(at 0 0)
+		(size 0.2 0.2)
+		(layers "F.Cu")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.7874 -0.127) (xy -1.78816 -0.127) (xy -1.78816 -1.12776) (xy -2.78892 -1.12776) (xy -2.78892 -0.127)
+					(xy -3.937 -0.127) (xy -3.937 -1.1684) (xy -10.2362 -1.1938) (xy -10.7696 -1.1938) (xy -10.7696 -7.1374)
+					(xy 14.6304 -7.1374) (xy 14.6304 -6.12648) (xy -1.78816 -6.12648) (xy -1.78816 -4.1275) (xy -0.7874 -4.1275)
+					(xy -0.7874 -3.12674) (xy -3.78714 -3.12674) (xy -3.78714 -4.1275) (xy -2.78892 -4.1275) (xy -2.78892 -5.12826)
+					(xy -8.7884 -5.12826) (xy -8.7884 -2.2606) (xy -0.7874 -2.2606) (xy -0.7874 -0.127)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_line
+				(start 0 0)
+				(end 0 -2.52222)
+				(width 0.4572)
+			)
+			(gr_line
+				(start 0 -2.52222)
+				(end -0.85344 -3.37566)
+				(width 0.4572)
+			)
+			(gr_line
+				(start -0.7874 -0.127)
+				(end -1.78816 -0.127)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -1.78816 -0.127)
+				(end -1.78816 -1.12776)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -1.78816 -1.12776)
+				(end -2.78892 -1.12776)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -2.78892 -1.12776)
+				(end -2.78892 -0.127)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -2.78892 -0.127)
+				(end -3.937 -0.127)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -3.937 -0.127)
+				(end -3.937 -1.1684)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -3.937 -1.1684)
+				(end -10.2362 -1.1938)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -10.2362 -1.1938)
+				(end -10.7696 -1.1938)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -10.7696 -1.1938)
+				(end -10.7696 -7.1374)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -10.7696 -7.1374)
+				(end 14.6304 -7.1374)
+				(width 0.2032)
+			)
+			(gr_line
+				(start 14.6304 -7.1374)
+				(end 14.6304 -6.12648)
+				(width 0.2032)
+			)
+			(gr_line
+				(start 14.6304 -6.12648)
+				(end -1.78816 -6.12648)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -1.78816 -6.12648)
+				(end -1.78816 -4.1275)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -1.78816 -4.1275)
+				(end -0.7874 -4.1275)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -0.7874 -4.1275)
+				(end -0.7874 -3.12674)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -0.7874 -3.12674)
+				(end -3.78714 -3.12674)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -3.78714 -3.12674)
+				(end -3.78714 -4.1275)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -3.78714 -4.1275)
+				(end -2.78892 -4.1275)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -2.78892 -4.1275)
+				(end -2.78892 -5.12826)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -2.78892 -5.12826)
+				(end -8.7884 -5.12826)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -8.7884 -5.12826)
+				(end -8.7884 -2.2606)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -8.7884 -2.2606)
+				(end -0.7874 -2.2606)
+				(width 0.2032)
+			)
+			(gr_line
+				(start -0.7874 -2.2606)
+				(end -0.7874 -0.127)
+				(width 0.2032)
+			)
+		)
+		(uuid "e1d8a43f-82fe-4df4-b85e-69e3465bec65")
+	)
+	(pad "2" smd custom
+		(at -2.29616 -0.4826)
+		(size 0.5 0.5)
+		(layers "F.Cu")
+		(zone_connect 2)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -1.74244 0.2121) (xy 1.61056 0.2121) (xy 1.61056 1.1121) (xy -1.74244 1.1121)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "717741d0-4868-4a4a-bc81-c48d4bad14f7")
+	)
+	(embedded_fonts no)
+)

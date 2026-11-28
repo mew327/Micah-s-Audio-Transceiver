@@ -1,0 +1,45 @@
+** Drc report for Guitar_Receiver_v2.kicad_pcb **
+** Created on 2026-11-28T00:09:54 **
+** Report includes: Errors, Warnings **
+
+** Found 5 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(157.8000 mm, 157.6450 mm): Pad A1 [GND] of J4 on F.Cu
+    @(158.1100 mm, 158.7200 mm): NPTH pad of J4
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(157.8000 mm, 157.6450 mm): Pad B12 [GND] of J4 on F.Cu
+    @(158.1100 mm, 158.7200 mm): NPTH pad of J4
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(164.2000 mm, 157.6450 mm): Pad A12 [GND] of J4 on F.Cu
+    @(163.8900 mm, 158.7200 mm): NPTH pad of J4
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(164.2000 mm, 157.6450 mm): Pad B1 [GND] of J4 on F.Cu
+    @(163.8900 mm, 158.7200 mm): NPTH pad of J4
+[lib_footprint_mismatch]: Footprint 'Jack_3.5mm_CUI_SJ1-3523N_Horizontal' does not match copy in library 'Connector_Audio'
+    Local override; warning
+    @(104.5000 mm, 158.5000 mm): Footprint J2
+
+** Found 2 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.0580 mm, 125.5780 mm): Track [Net-(U1-DECA)] on F.Cu, length 1.4280 mm
+    @(106.4360 mm, 122.4280 mm): Track [Net-(U1-DECA)] on F.Cu, length 0.9920 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.6466 mm, 111.0705 mm): Pad 1 [Net-(AE1-A)] of AE1 on F.Cu
+    @(108.2530 mm, 112.9940 mm): Track [Net-(AE1-A)] on F.Cu, length 0.7600 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

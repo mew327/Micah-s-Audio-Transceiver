@@ -1,0 +1,4 @@
+﻿References,QuantityPerBoard,MPN,Manufacturer,Value,Footprint,Voltage,Dielectric,Ratings,Source,Notes,Population
+C27,0,,,DNP,Capacitor_SMD:C_0201_0603Metric,25V minimum when populated,C0G when populated,0201 tuning reserve,https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/chapters/ref_circuitry.html-concept_refcircuit_config_1,Initial prototype DNP; retain pads. RF measurement determines capacitance if needed.,DNP
+C28,0,,,DNP,Capacitor_SMD:C_0201_0603Metric,25V minimum when populated,C0G when populated,0201 tuning reserve,https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/chapters/ref_circuitry.html-concept_refcircuit_config_1,Initial prototype DNP; retain pads. RF measurement determines capacitance if needed.,DNP
+AE1,0,,,Antenna_Shield,Receiver_v3:IFA_SWRU120D_GroundedRoot_Prototype,,,Printed copper antenna,https://www.ti.com/lit/an/swru120d/swru120d.pdf,Fabricated copper;exclude from purchased BOM and placement list.,PRINTED COPPER

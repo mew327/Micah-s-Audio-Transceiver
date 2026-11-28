@@ -1,0 +1,43 @@
+** Drc report for Guitar_Receiver_v3.kicad_pcb **
+** Created on 2026-11-28T13:11:46 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 7 DRC violations **
+[shorting_items]: Items shorting two nets (nets /VBAT and GND)
+    Local override; error
+    @(150.4000 mm, 163.1000 mm): Track [/VBAT] on F.Cu, length 3.7500 mm
+    @(150.2500 mm, 161.3000 mm): Track [GND] on F.Cu, length 1.2500 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(150.4000 mm, 163.1000 mm): Track [/VBAT] on F.Cu, length 3.7500 mm
+    @(150.2500 mm, 161.3000 mm): Pad 1 [GND] of C19 on F.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(150.8625 mm, 158.9500 mm): Track [/VBAT] on F.Cu, length 1.4875 mm
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(151.2000 mm, 162.6000 mm): Reference field of C19
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(154.2000 mm, 163.1500 mm): Reference field of C18
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.2000 mm, 163.1500 mm): Reference field of C18
+    @(154.2000 mm, 162.2500 mm): Pad 2 [/USB_5V] of C18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(151.9940 mm, 161.4180 mm): Reference field of U3
+    @(152.1500 mm, 161.3000 mm): Pad 2 [/VBAT] of C19 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

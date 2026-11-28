@@ -1,0 +1,98 @@
+RECEIVER V3 — PURCHASING BOM AND CHARGER CAPACITOR REVISION
+2026-11-28 — ENGINEERING PACKAGE; NOT RELEASED FOR ORDER
+
+Completed
+59 fitted components now have exact manufacturer part numbers in the matched
+v3 schematic and PCB:40 unique purchasing lines. C27/C28 are explicitly DNP
+for the first prototype; AE1 is printed copper and is excluded from purchasing
+and placement. Battery Adafruit258 is listed separately as an accessory.
+Supplier stock, cut-tape quantities, lot traceability and quotations are not
+guaranteed by selection of an MPN. Do not substitute without checking ratings,
+pin map, footprint, RF parasitics and programmable oscillator frequency.
+
+BOM_Purchasing.csv groups fitted references/quantity per board; it is not a
+shopping cart or purchase authorization. BOM_All_References.csv includes all
+62 references and population states. Manufacturer sources and engineering
+notes accompany each line. selected_parts.json is the structured selection.
+
+Charger change
+Microchip DS20001984H specifies at least4.7uF local VDD bypass and at least
+4.7uF VBAT output capacitance for stability without a battery. A nominal4.7uF
+0603 X7R candidate loses roughly45% at5V on its manufacturer's typical curve.
+A22uF10V0603 TDK candidate was also rejected: roughly80% loss at5V.
+
+C18 now GRM21BR61H106KE43L:10uF,50V,X5R,10%,0805,maximum1.45mm
+height. Murata's typical25C curve indicates about6–7uF at5V before initial
+tolerance, temperature, aging and small-signal AC effects. This improves
+room-temperature margin while keeping nominal directly attached USB input
+capacitance10uF. It does not establish USB attach/inrush compliance or a
+guaranteed4.7uF minimum across all combined extremes. Qualify on prototypes.
+
+C19 now GRM21BR61E226ME44L:22uF,25V,X5R,20%,0805,maximum1.45mm
+height. The manufacturer's typical curve indicates approximately12uF at4.2V
+before other effects. This provides substantially more output-capacitance
+margin than the original generic4.7uF position. Typical curves are not
+production minimum guarantees; check charger startup, battery absent/present
+stability, termination/recharge and temperature on the assembled prototype.
+Reference sheets/plots are saved in References/. Manufacturer PDFs mirrored
+by vendors are identified in Source fields; graph values are approximate.
+
+Both capacitor values/footprints and manufacturer metadata match schematic.
+C19 center151.2,161.3mm,180deg; C18 center154.2,161.3mm,-90deg. Their
+new0.30mm front links use axis/45-degree segments. They share one existing
+0.60/0.30mm through ground via, moved to152.4,162.8mm; the redundant old
+C19 ground via was removed. The shared via is tented on both faces, with
+24/24 annulus samples contacting each saved In1/B ground plane. Conservative
+hole-to-pad bounding-box spacing, allowing0.05mm mask expansion, is at least
+0.575mm. Final mask registration and assembly process still need CAM review.
+
+Other selection checks
+U3 MCP73831T-2ACI/OT is explicitly4.20V. R6=10k gives nominal100mA
+charging, consistent with the selected protected battery's500mA maximum.
+R6 does not select500mA. Charging the1200mAh pack at100mA takes more than
+12hours including the constant-voltage tail; runtime is a separate measurement.
+U4 TPS63031DSKR is the fixed3.3V device. Q1 2N7002,215 pin orderG1/S2/D3
+matches the circuit and only switches enable, not load current. L1 selects
+the Nordic120mA saturation/650mohm maximum-DCR part, rather than confusing
+its350mA temperature-rise reference with saturation rating. RF capacitors
+and inductors follow the Nordic QFAA nominal specifications; C24/C25 and
+L3–L5 retain the specified manufacturer base parts. These selections do not
+prove RF matching. Y2 preserves32MHz/CL8pF; Kyocera drawing includes the
+exact MPN. Y1 preserves the exact12.288MHz/3.3V/OE programmed option;
+supplier must deliver that full code, not an unprogrammed oscillator.
+
+Validation
+KiCad10.0.7 native DRC:0violations,0unconnected,0schematic-parity issues.
+Native ERC:0errors/0warnings. See Reports/final_drc.rpt and final_erc.rpt;
+installation checks, if completed, are recorded separately in Reports/.
+Change audit confirms only C18/C19 pad/placement geometry and local charger
+segments/shared ground via changed. All other existing track geometry,
+component pad geometry, placements and board outline are retained, including
+RF/HFXO special returns and the accepted BCLK segment. General ground via
+rings remain at least0.15mm. C25 isolation/bottom contacts and25 exposed-pad
+hole locations were rechecked. These native checks do not verify operation.
+
+Regenerated11 Gerbers plus job file, separate PTH/NPTH drills/maps,59-reference
+placement CSV and filled/capped-hole schedule. Actual generated copper,
+mask/paste and outline layers rendered for visual review. Native placement
+coordinates/rotations require assembler orientation mapping. C27/C28 DNP
+paste deposits must be omitted in the assembler stencil job. Use this package
+instead of the earlier Receiver_v3_Review_20261128 manufacturing exports.
+
+Still required before the first prototype order
+1 Supplier acceptance of1.6mm custom thin-prepreg construction, actual RF
+  feed impedance and25 resin-filled/copper-capped/planarized EP holes, plus
+  reviewed stencil/custom J4 land process. This can be handled during online
+  quote/DFM/chat; email is not a prerequisite. No supplier acceptance inferred.
+2 Physical battery-plug polarity and enclosure/pack/cable/retention clearance.
+  The current62x34mm placeholder has no tolerance or wire restraint margin.
+3 Verify actual supplier availability and approve the exact BOM and final
+  CAM/assembly preview. Review substitutions rather than accepting defaults.
+
+After assembly, validate power/charging first, then clocks/codec/audio and RF
+tuning/range, latency, dropout behavior and runtime. Bench tests are not a
+prerequisite to ordering the first prototype, but the prototype may require
+a revision. No functional performance, runtime or enclosure fit is claimed.
+
+No purchase, fabrication order, message, email, commit, push or flash performed.
+Reload receiver v3 from disk before saving an older KiCad editor session.

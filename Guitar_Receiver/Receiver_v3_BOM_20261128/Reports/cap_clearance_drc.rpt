@@ -1,0 +1,22 @@
+** Drc report for Guitar_Receiver_v3.kicad_pcb **
+** Created on 2026-11-28T13:16:34 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 1 DRC violations **
+[shorting_items]: Items shorting two nets (nets /USB_5V and GND)
+    Local override; error
+    @(154.7000 mm, 160.3000 mm): Track [/USB_5V] on In2.Cu, length 28.8000 mm
+    @(153.0000 mm, 160.2500 mm): Via [GND] on F.Cu - B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,112 @@
+RECEIVER V3 ORDERING AND PHYSICAL CHECKS
+Saved 2026-11-28
+
+Use PCBWay's normal online quote and file-review process to avoid a separate
+email or call. Their internal engineering review is still required for this
+board's custom construction. If the review raises a question, respond through
+the order page before accepting a changed specification.
+
+Current status: fabrication files are prepared. Supplier acceptance of the
+custom construction/process is pending. Actual battery plug polarity and
+physical fit have not been checked. No order or message has been submitted.
+
+1. SUBMIT THE MANUFACTURING REQUIREMENTS ONLINE
+
+Open https://www.pcbway.com/orderonline.aspx and upload:
+Receiver_v3_PCBWay_Fabrication_20261128.zip
+
+Enter these basic specifications:
+- Four copper layers; board dimensions77 x65 mm.
+- Finished thickness1.6 mm, with the required custom stackup.
+- ENIG finish, green solder mask, white silkscreen.
+- Finished outer copper1 oz; inner copper1 oz as specified in the order notes.
+
+Enable Custom stackup, Impedance control and Via in pad. The form's
+"All vias filled with resin and capped" option would change our selective
+process; leave it unchecked and specify the25 required holes using the
+included coordinate table. Ordinary vias remain tented.
+
+The ZIP includes Manufacturing information under its root:
+PCBWay_Order_Specification.txt, Requested_Stackup.csv and
+Filled_Capped_Holes.csv. Follow the full order specification. Do not accept
+a default standard1.6 mm stackup instead of the thin-prepreg construction.
+
+Copy this into the order notes:
+
+Follow the enclosed PCBWay_Order_Specification.txt. Custom thin-prepreg
+construction and50-ohm RF feed are required. Selectively resin-fill,
+copper-cap and planarize the25 exposed-pad holes in Filled_Capped_Holes.csv;
+other vias remain tented. Please confirm the specified construction,
+impedance and connector-hole tolerances before production. Return proposed
+changes for approval.
+
+Before paying or authorizing production, check that the returned quote/work
+files acknowledge those requirements. A generic "files passed" result alone
+does not confirm the actual stackup, impedance or filled/capped-hole process.
+Any changed geometry or construction needs design review and possibly new
+manufacturing outputs.
+
+PCBWay's current ordering options and instructions:
+https://www.pcbway.com/orderonline.aspx
+https://www.pcbway.com/helpcenter/Findproducts/How_do_I_place_an_order_.html
+
+2. CHECK THE BATTERY AND MECHANICAL FIT
+
+Print Manufacturing/Assembly_Reference_1to1.pdf at100% or Actual Size,
+not Fit to Page. Measure the PCB outline: it must be77 x65 mm. Measure
+the board outline rather than the connector bodies projecting beyond it.
+
+Draw the nominal62 x34 mm battery rectangle starting13.7 mm from the PCB's
+left edge and20.4 mm from its top edge. The exact saved reservation is
+X113.723..175.723 / Y120.38..154.38 in KiCad coordinates, with board origin
+X100/Y100 at the upper-left corner of the overall outline.
+
+Compare the actual Adafruit258 pack with this rectangle. Check room for
+wires, connector seating, retention, component heights and enclosure walls,
+and access to the USB/headphone connectors and power switch. The present
+reservation is the nominal pack size and has no extra tolerance margin.
+The printed enclosure will follow the PCB dimensions; its physical fit is
+still to be verified. The paper drawing checks plan-view geometry; component
+and pack heights also need checking in the enclosure design.
+
+For polarity, keep the battery disconnected from the board. Use a JST-PH
+breakout/extension and a multimeter in DC-voltage mode to identify its
+terminals without bridging the contacts. A positive reading identifies the
+red probe's terminal as positive relative to the black probe's terminal.
+Check the keyed mating orientation: the battery terminal mating with
+J3 pad1 must be positive/VBAT; the terminal mating with pad2 must be GND.
+Do not rely on connector shape or wire colour alone. Confirm polarity
+before powering the assembled board.
+
+Selected battery and manufacturer's polarity note:
+https://www.adafruit.com/product/258
+
+3. REQUEST ASSEMBLY AND COMPONENT SOURCING ONLINE
+
+If you want populated boards, select PCB Assembly and upload the current:
+- Manufacturing/BOM_Purchasing.csv
+- Manufacturing/Placement.csv
+- Manufacturing/Assembly_Reference_1to1.pdf
+
+Receiver_v3_Assembly_Reference_20261128.zip bundles the manufacturing and
+assembly reference files. Uploading Gerbers alone does not request fitting
+the components. Use only this latest revision, not older BOM/review ZIPs.
+
+Specify no substitutions without approval. C27/C28 remain DNP; AE1 is
+printed copper, not a purchased component. Review the proposed component
+list, availability, exact delivered part codes, polarity/orientation mapping
+and complete fabrication/assembly price before accepting the quote.
+The earlier approximatelyUSD39 estimate covered components plus battery;
+it excluded PCB fabrication, assembly/setup, enclosure, shipping and tax.
+
+PCBWay assembly upload instructions:
+https://www.pcbway.com/helpcenter/pcb_assembly_ordering/How_to_Upload_PCB_Assembly_PCBA__Inquiry.html
+Substitution guidance:
+https://www.pcbway.com/helpcenter/pcb_assembly_ordering/Will_you_recommend_substitutes_when_you_quote_.html
+
+FILE LOCATION
+The current installed project's fabrication package is:
+C:\Users\mattw\Projects\Micah-s-Audio-Transceiver\Guitar_Receiver\Receiver_v3_Fabrication_20261128
+
+This standalone guide supplements the existing manufacturing ZIPs; it does
+not replace their mandatory order specification or indicate supplier approval.

@@ -1,0 +1,1 @@
+Use Receiver_v3_Fabrication_20261128 for the current receiver v3 fabrication files. The earlier BOM/review ZIPs are superseded.

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "all_existing_tracks_and_vias_identical": true,
+  "all_component_positions_identical": true,
+  "outline_including_J2_notch_identical": true,
+  "schematic_wires_labels_cached_symbols_identical": true,
+  "removed_only_four_DNP_paste_apertures": [
+    [
+      "C27",
+      "c106f67f-5027-4090-9e94-8c06ecb86232"
+    ],
+    [
+      "C27",
+      "1acb707d-2e2e-419e-96f5-c58d28593421"
+    ],
+    [
+      "C28",
+      "6c1db736-b71b-4d4b-b4fa-c6b8d8dc85f4"
+    ],
+    [
+      "C28",
+      "58333ace-233f-48d4-9843-660bf6c015c3"
+    ]
+  ],
+  "only_changed_copper_and_drills": "J2 R/S/T slot width0.8mm,length1.5mm; pad cross-width1.4mm for0.30mm annulus",
+  "pcb_sha256": "42aad0c8731b740cf5c5b9c4806aa7d82e01ce66ee78ccd184b97694545166b4"
+}

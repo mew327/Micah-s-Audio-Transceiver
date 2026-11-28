@@ -1,0 +1,13 @@
+RECEIVER V3 PURCHASING BOM WORK — 2026-11-28
+1 Back up/hash installed v3 PCB/schematic/project/rules/tables/libraries.
+2 Select exact populated part numbers against primary manufacturer documents,
+  actual footprint/pin map and current saved circuit. Preserve Nordic RF parts.
+3 Review ceramic DC-bias/temperature/tolerance, inductors/current/DCR,
+  charger option/polarity, connectors and assembly heights. Any value change
+  must be justified and checked in both schematic and PCB.
+4 Establish C27/C28 initial DNP; antenna is PCB copper, not a purchased part.
+5 Add selected MPN/manufacturer/datasheet/population metadata to workspace
+  matched v3 copy. Native ERC/DRC/parity and original-copper audit.
+6 Export per-reference and grouped purchasing BOM, source evidence, checks
+  and remaining order gates. Apply with source-hash guard/backup and required
+  filesystem permission. No purchases/messages/orders automatically.

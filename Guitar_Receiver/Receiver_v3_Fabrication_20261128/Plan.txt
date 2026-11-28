@@ -1,0 +1,17 @@
+Receiver v3 prototype fabrication preparation — 2026-11-28
+
+1. Preserve and hash the installed v3 source. Select active replacement MPNs
+   for C1 and C2/C4/C6/C8/C21 against primary manufacturer specifications,
+   delivered ordering codes, existing lands and operating voltages.
+2. Update the matched schematic/PCB and exact purchasing/population records.
+   Preserve nominal capacitance, copper, special RF/HFXO returns and all
+   placements. Check and remove paste at the two explicit DNP tuning sites.
+3. Native ERC, DRC and schematic parity must be zero. Audit intended changes,
+   RF/ground continuity and exported mask/paste/drill/outline alignment.
+4. Generate fabrication-only and assembly-reference files with explicit
+   custom stackup, impedance, filled/capped-hole, DNP and orientation notes.
+   Produce manifests and a practical order specification, not a fake supplier
+   approval. User confirms physical battery polarity/fit has not been checked.
+5. Install the validated v3 revision with source-hash guard and new backup;
+   copy final package into Projects using required filesystem authorization.
+   No order/upload/message/commit/push. Record actual remaining release holds.

@@ -1,0 +1,7 @@
+(version 1)
+(rule "General track minimum retained at 0.20mm"
+ (condition "A.Type == 'Track' && A.NetName != 'Net-(AE1-A)'")
+ (constraint track_width (min 0.20mm)))
+(rule "RF feed: 0.15mm minimum for custom 90um stackup"
+ (condition "A.Type == 'Track' && A.NetName == 'Net-(AE1-A)'")
+ (constraint track_width (min 0.15mm)))

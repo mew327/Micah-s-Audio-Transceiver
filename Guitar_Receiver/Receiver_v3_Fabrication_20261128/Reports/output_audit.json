@@ -1,0 +1,58 @@
+{
+  "F_Cu.gtl": {
+    "changed_pixel_bbox": [
+      114,
+      1584,
+      316,
+      1927
+    ]
+  },
+  "In1_Cu.g1": {
+    "changed_pixel_bbox": [
+      45,
+      1578,
+      2198,
+      1935
+    ],
+    "raster_fracture_seams": "Renderer boundary rasterization differs; unchanged native fill samples outside J2 independently checked at0.2mm grid. These pixels are not a physical-clearance measurement."
+  },
+  "In2_Cu.g2": {
+    "changed_pixel_bbox": [
+      114,
+      1584,
+      316,
+      1927
+    ]
+  },
+  "B_Cu.gbl": {
+    "changed_pixel_bbox": [
+      80,
+      1580,
+      646,
+      1935
+    ],
+    "raster_fracture_seams": "Renderer boundary rasterization differs; unchanged native fill samples outside J2 independently checked at0.2mm grid. These pixels are not a physical-clearance measurement."
+  },
+  "F_Mask.gts": {
+    "changed_pixel_bbox": [
+      114,
+      1584,
+      316,
+      1927
+    ]
+  },
+  "B_Mask.gbs": {
+    "changed_pixel_bbox": [
+      114,
+      1584,
+      316,
+      1927
+    ]
+  },
+  "Edge_Cuts.gm1": {
+    "changed_pixel_bbox": null
+  },
+  "DNP_paste_apertures_absent": true,
+  "NPTH_drill_program_unchanged": true,
+  "CPL_fitted_references": 59
+}

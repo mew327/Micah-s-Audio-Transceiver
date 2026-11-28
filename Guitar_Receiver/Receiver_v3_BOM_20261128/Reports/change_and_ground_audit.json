@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "removed_old_charger_segments_and_one_redundant_ground_via": [
+    "31bc4a1c-6e8b-4cb8-b5ae-89758b5fa8d3",
+    "55c8f655-e994-47ae-a899-277aff5c46a7",
+    "6d66c20d-eda8-4935-943d-807651577e3c",
+    "7c260ffc-6b19-415e-8e67-3dd1e36e077e",
+    "8c148d85-fae9-4326-a6a1-4c259e9a7c25",
+    "8e76dead-77db-494b-a84c-ce1809171fdc",
+    "b517a83c-df38-4c7f-bfcd-78149b762253"
+  ],
+  "relocated_existing_C18_ground_via": [
+    "b9e06305-0af8-44a9-82f1-1f5b80f04bfe"
+  ],
+  "new_F_Cu_0p3mm_axis_or_45_degree_segments": 12,
+  "other_track_geometry_unchanged": true,
+  "footprint_pad_geometry_changes_only": [
+    "C18",
+    "C19"
+  ],
+  "other_placements_and_pad_geometry_unchanged": true,
+  "outline_unchanged": true,
+  "shared_capacitor_ground_via_xy_mm": [
+    152.4,
+    162.8
+  ],
+  "shared_ground_annulus_plane_contact_samples": {
+    "In1.Cu": 24,
+    "B.Cu": 24
+  },
+  "pcb_sha256": "1e101d7aaafff7544fd83ce3baed4cea2a2ea85dbde6504a95d554232c7030b4",
+  "shared_ground_via_tented_both_faces": true,
+  "minimum_hole_to_front_pad_bbox_expanded_0p05mm_gap_mm": [
+    0.575000000000034,
+    "C19",
+    "1"
+  ]
+}

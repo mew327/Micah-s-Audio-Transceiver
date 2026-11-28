@@ -1,0 +1,9 @@
+{
+  "release_holds": "Supplier stackup/impedance/filled-capped-hole process; physical fit/polarity; final supplier/CAM review",
+  "backup_directory": "C:\\Users\\mattw\\Projects\\Micah-s-Audio-Transceiver\\Guitar_Receiver\\Receiver_v3_BOM_Backup_20261128",
+  "pcb_sha256": "1e101d7aaafff7544fd83ce3baed4cea2a2ea85dbde6504a95d554232c7030b4",
+  "status": "INSTALLED AND NATIVE CHECKS PASSED",
+  "date": "2026-11-28",
+  "project_directory": "C:\\Users\\mattw\\Projects\\Micah-s-Audio-Transceiver\\Guitar_Receiver",
+  "validation": "DRC0, unconnected0, parity0; ERC0errors0warnings"
+}
