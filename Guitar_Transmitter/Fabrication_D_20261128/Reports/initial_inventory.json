@@ -1,0 +1,7480 @@
+[
+  {
+    "ref": "J1",
+    "value": "SWD_DEBUG",
+    "xy": [
+      105.865,
+      138.96
+    ],
+    "angle": 0.0,
+    "fp": "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical",
+    "fields": {
+      "Reference": "J1",
+      "Value": "SWD_DEBUG",
+      "Datasheet": "",
+      "Description": "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)",
+      "KiLib_Generator": "connector/pin_header_socket",
+      "MPN": "FTSH-105-01-L-D",
+      "Manufacturer": "Samtec",
+      "Ratings": "2x5;1.27mm pitch;0.40mm square pins;TH;2.29mm tail",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://suddendocs.samtec.com/catalog_english/ftsh_th.pdf",
+      "BOM Notes": "Unshrouded. Existing0.65mm holes fit0.40mm square pins; post3.05mm plus2.51mm body. Confirm debug cable orientation manually.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          105.865,
+          138.96
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          107.135,
+          138.96
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "Net-(J1-Pin_2)"
+      },
+      {
+        "number": "3",
+        "xy": [
+          105.865,
+          140.23
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "4",
+        "xy": [
+          107.135,
+          140.23
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "Net-(J1-Pin_4)"
+      },
+      {
+        "number": "5",
+        "xy": [
+          105.865,
+          141.5
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "6",
+        "xy": [
+          107.135,
+          141.5
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "unconnected-(J1-Pin_6-Pad6)"
+      },
+      {
+        "number": "7",
+        "xy": [
+          105.865,
+          142.77
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "unconnected-(J1-Pin_7-Pad7)"
+      },
+      {
+        "number": "8",
+        "xy": [
+          107.135,
+          142.77
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "unconnected-(J1-Pin_8-Pad8)"
+      },
+      {
+        "number": "9",
+        "xy": [
+          105.865,
+          144.04
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "unconnected-(J1-Pin_9-Pad9)"
+      },
+      {
+        "number": "10",
+        "xy": [
+          107.135,
+          144.04
+        ],
+        "size": [
+          1.0,
+          1.0
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": "Net-(J1-Pin_10)"
+      }
+    ]
+  },
+  {
+    "ref": "R14",
+    "value": "1.1M",
+    "xy": [
+      156.5,
+      111.5
+    ],
+    "angle": 0.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R14",
+      "Value": "1.1M",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          155.675,
+          111.5
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/BUF_IN"
+      },
+      {
+        "number": "2",
+        "xy": [
+          157.325,
+          111.5
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/VBIAS"
+      }
+    ]
+  },
+  {
+    "ref": "L5",
+    "value": "3.5nH",
+    "xy": [
+      108.266,
+      117.393
+    ],
+    "angle": 90.0,
+    "fp": "Inductor_SMD:L_0201_0603Metric",
+    "fields": {
+      "Reference": "L5",
+      "Value": "3.5nH",
+      "Datasheet": "",
+      "Description": "Inductor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Tolerance": "\u00b10.1 nH",
+      "Current Rating": "\u2265500 mA",
+      "DC Resistance (DCR)": "\u22640.17 \u03a9",
+      "Package": "0201 imperial / 0603 metric",
+      "Quality Factor": "",
+      "Self-Resonant Frequency (SRF)": "",
+      "MPN": "LQP03HQ3N5B02D",
+      "Manufacturer": "Murata",
+      "Ratings": "3.5nH;0.1nH;500mA;DCR0.17ohm max;0201",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-ind-s-2602.ashx?cvid=20260515010000000000&la=en-gb",
+      "BOM Notes": "Exact Nordic specified RF base part.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          108.266,
+          117.738
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          108.266,
+          117.048
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          108.266,
+          117.713
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C25-Pad2)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          108.266,
+          117.073
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/RF_OUT"
+      }
+    ]
+  },
+  {
+    "ref": "R15",
+    "value": "100R",
+    "xy": [
+      153.0,
+      117.0
+    ],
+    "angle": -90.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R15",
+      "Value": "100R",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          153.0,
+          116.175
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U5--)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          153.0,
+          117.825
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C33-Pad1)"
+      }
+    ]
+  },
+  {
+    "ref": "C5",
+    "value": "10uF",
+    "xy": [
+      129.5,
+      112.0
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Reference": "C5",
+      "Value": "10uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "10V",
+      "MPN": "GRM21BR71A106KA73L",
+      "Manufacturer": "Murata",
+      "Ratings": "10uF;10%;0805;max1.4mm",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Check DC-bias/AC conditions; nominal10uF retained. Regulator has two10uF output capacitors.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          129.5,
+          112.95
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          129.5,
+          111.05
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C9",
+    "value": "2.2uF",
+    "xy": [
+      101.5,
+      125.1
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C9",
+      "Value": "2.2uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X6T",
+      "Voltage Rating": "2.5V",
+      "Tolerance": "\u00b120%",
+      "Package": "0201 imperial (0603 metric)",
+      "MPN": "GRM033D80E225ME47D",
+      "Manufacturer": "Murata",
+      "Ratings": "2.2uF;20%;0201;max0.39mm",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Matches Nordic QFAA reference capacitance/dielectric/tolerance/voltage; DECA/DECD only, never3V3.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          101.5,
+          125.445
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          101.5,
+          124.755
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          101.5,
+          125.42
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECA)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          101.5,
+          124.78
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "FB1",
+    "value": "120R@100MHz",
+    "xy": [
+      101.5,
+      126.6
+    ],
+    "angle": 90.0,
+    "fp": "Inductor_SMD:L_0201_0603Metric",
+    "fields": {
+      "Reference": "FB1",
+      "Value": "120R@100MHz",
+      "Datasheet": "",
+      "Description": "Ferrite bead, 120 ohm at 100MHz, \u2265200mA, DCR \u22640.5 ohm",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Current Rating": "200 mA",
+      "DC Resistance": "\u22640.5 \u03a9",
+      "Package": "0201 imperial (0603 metric)",
+      "Impedance": "120 \u03a9 at 100 MHz",
+      "Manufacturer": "Murata",
+      "MPN": "BLM03AG121SN1D",
+      "Ratings": "120ohm@100MHz;200mA;DCR0.5ohm max;0201",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.murata.com/en-us/products/productdetail?partno=BLM03AG121SN1D",
+      "BOM Notes": "Existing MPN retained; matches Nordic filter specification.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          101.5,
+          126.945
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          101.5,
+          126.255
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          101.5,
+          126.92
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECD)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          101.5,
+          126.28
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECA)"
+      }
+    ]
+  },
+  {
+    "ref": "C7",
+    "value": "10uF",
+    "xy": [
+      139.5,
+      111.7
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Reference": "C7",
+      "Value": "10uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "10V",
+      "MPN": "GRM21BR71A106KA73L",
+      "Manufacturer": "Murata",
+      "Ratings": "10uF;10%;0805;max1.4mm",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Check DC-bias/AC conditions; nominal10uF retained. Regulator has two10uF output capacitors.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          138.55,
+          111.7
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U2-DREG)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          140.45,
+          111.7
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C35",
+    "value": "100nF X7R",
+    "xy": [
+      168.0,
+      116.5
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C35",
+      "Value": "100nF X7R",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          168.0,
+          117.275
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/VBIAS"
+      },
+      {
+        "number": "2",
+        "xy": [
+          168.0,
+          115.725
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "Q1",
+    "value": "2N7002",
+    "xy": [
+      128.7775,
+      162.578
+    ],
+    "angle": 0.0,
+    "fp": "Package_TO_SOT_SMD:SOT-23",
+    "fields": {
+      "Reference": "Q1",
+      "Value": "2N7002",
+      "Datasheet": "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF",
+      "Description": "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23",
+      "KiLib_Generator": "package/gullwing",
+      "MPN": "2N7002,215",
+      "Manufacturer": "Nexperia",
+      "Ratings": "60V;SOT23;G1/S2/D3",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://assets.nexperia.com/documents/data-sheet/2N7002.pdf",
+      "BOM Notes": "Gate driven byUSB; only pulls regulator enable through100k, not load power switching.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          127.84,
+          161.628
+        ],
+        "size": [
+          1.475,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      },
+      {
+        "number": "2",
+        "xy": [
+          127.84,
+          163.528
+        ],
+        "size": [
+          1.475,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "3",
+        "xy": [
+          129.715,
+          162.578
+        ],
+        "size": [
+          1.475,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/REG_EN"
+      }
+    ]
+  },
+  {
+    "ref": "C11",
+    "value": "10uF",
+    "xy": [
+      102.5,
+      130.0
+    ],
+    "angle": -90.0,
+    "fp": "Capacitor_SMD:C_0402_1005Metric",
+    "fields": {
+      "Reference": "C11",
+      "Value": "10uF",
+      "Datasheet": "",
+      "Description": "Ceramic MLCC, 10uF, X6S, 6.3V, \u00b120%, 0402 imperial",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X6S",
+      "Voltage Rating": "6.3V",
+      "Tolerance": "\u00b120%",
+      "Package": "0402 imperial (1005 metric)",
+      "MPN": "GRM155C80J106ME18D",
+      "Manufacturer": "Murata",
+      "Ratings": "10uF;20%;0402;max0.7mm",
+      "BOM Source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155C80J106ME18-01A.pdf",
+      "BOM Notes": "Matches Nordic reference nominal specification; voltage-bias/temperature change is not zero.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          102.5,
+          129.52
+        ],
+        "size": [
+          0.56,
+          0.62
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          102.5,
+          130.48
+        ],
+        "size": [
+          0.56,
+          0.62
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "U5",
+    "value": "OPA320AIDBVR",
+    "xy": [
+      152.0,
+      113.0
+    ],
+    "angle": 180.0,
+    "fp": "Package_TO_SOT_SMD:SOT-23-5",
+    "fields": {
+      "Reference": "U5",
+      "Value": "OPA320AIDBVR",
+      "Datasheet": "https://www.ti.com/lit/gpn/opa320",
+      "Description": "",
+      "KiLib_Generator": "package/gullwing",
+      "MPN": "OPA320AIDBVR"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          153.1375,
+          113.95
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U5--)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          153.1375,
+          113.0
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "3",
+        "xy": [
+          153.1375,
+          112.05
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/BUF_IN"
+      },
+      {
+        "number": "4",
+        "xy": [
+          150.8625,
+          112.05
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U5--)"
+      },
+      {
+        "number": "5",
+        "xy": [
+          150.8625,
+          113.95
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      }
+    ]
+  },
+  {
+    "ref": "C37",
+    "value": "1uF X7R",
+    "xy": [
+      143.5,
+      112.5
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C37",
+      "Value": "1uF X7R",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          143.5,
+          113.275
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          143.5,
+          111.725
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C24",
+    "value": "1.5pF",
+    "xy": [
+      106.678,
+      120.495
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C24",
+      "Value": "1.5pF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor, NP0/C0G ceramic; \u00b10.05 pF; \u226525 V; high-Q RF capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "C0G",
+      "Tolerance": "\u00b10.05 pF",
+      "Voltage Rating": "25V",
+      "Package": "0201 imperial / 0603 metric",
+      "Quality Factor": "",
+      "Self-Resonant Frequency (SRF)": "",
+      "MPN": "GJM0335C1E1R5WB01D",
+      "Manufacturer": "Murata",
+      "Ratings": "1.5pF;0.05pF;0201;high-Q",
+      "BOM Source": "https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/chapters/ref_circuitry.html-concept_refcircuit_config_1",
+      "BOM Notes": "Exact Nordic specified base part; preserve special VSS_PA return.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          106.678,
+          120.84
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          106.678,
+          120.15
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          106.678,
+          120.815
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          106.678,
+          120.175
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C24-Pad2)"
+      }
+    ]
+  },
+  {
+    "ref": "Y2",
+    "value": "32MHz",
+    "xy": [
+      103.732,
+      119.991
+    ],
+    "angle": 180.0,
+    "fp": "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm",
+    "fields": {
+      "Reference": "Y2",
+      "Value": "32MHz",
+      "Datasheet": "",
+      "Description": "Four pin crystal, GND on pins 2 and 4",
+      "KiLib_Generator": "crystal_resonator_oscillator",
+      "Load Capacitance (CL)": "8pF",
+      "Total Frequency Tolerance": "\u2264\u00b140 ppm",
+      "Package": "2016 metric \u2014 2.0 \u00d7 1.6 mm",
+      "MPN": "CX2016DB32000D0FLJCC",
+      "Manufacturer": "Kyocera AVX",
+      "Ratings": "32MHz;CL8pF;10ppm initial;15ppm temperature;80ohm max ESR;2016-4pad",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.unikeyic.com/media/datasheet/fe/3e/ee0a/fe/7006a66f469f243f06be3fa84a4d768e.pdf",
+      "BOM Notes": "Manufacturer drawing K1101-13745-372, mirrored. Keep exact CL/frequency; internal HFXO load setup and startup remain firmware/bench work.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          104.432,
+          119.441
+        ],
+        "size": [
+          0.9,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-XC1)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          103.032,
+          119.441
+        ],
+        "size": [
+          0.9,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "3",
+        "xy": [
+          103.032,
+          120.541
+        ],
+        "size": [
+          0.9,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-XC2)"
+      },
+      {
+        "number": "4",
+        "xy": [
+          104.432,
+          120.541
+        ],
+        "size": [
+          0.9,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C33",
+    "value": "1uF X7R 16V",
+    "xy": [
+      147.0,
+      116.5
+    ],
+    "angle": 180.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C33",
+      "Value": "1uF X7R 16V",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          147.775,
+          116.5
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C33-Pad1)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          146.225,
+          116.5
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "ADC_IN1P"
+      }
+    ]
+  },
+  {
+    "ref": "C8",
+    "value": "100nF",
+    "xy": [
+      122.0,
+      115.5
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C8",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "100V",
+      "Tolerance": "\u00b110%",
+      "MPN": "GRM188R72A104KA35D",
+      "Manufacturer": "Murata",
+      "Ratings": "100 nF;10%;0603;maximum height0.90mm",
+      "BOM Source": "https://media.digikey.com/pdf/Data%20Sheets/Murata%20PDFs/GRM188R72A104KA35.pdf",
+      "BOM Notes": "Current active replacement: unchanged100nF/X7R/10%/0603;100V rating replaces50V. Manufacturer package/dimensions checked. Existing copper/mask/paste lands and connections retained.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          121.225,
+          115.5
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          122.775,
+          115.5
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      }
+    ]
+  },
+  {
+    "ref": "SW1",
+    "value": "SW_SPDT",
+    "xy": [
+      172.597,
+      159.693
+    ],
+    "angle": 90.0,
+    "fp": "Button_Switch_SMD:SW_SPDT_CK_JS102011SAQN",
+    "fields": {
+      "Reference": "SW1",
+      "Value": "SW_SPDT",
+      "Datasheet": "",
+      "Description": "Single Pole Single Throw (SPST) switch",
+      "Manufacturer": "Littelfuse C&K",
+      "MPN": "JS102011SAQN",
+      "Ratings": "SPDT;side actuated;SMT;0.3A@6V",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.littelfuse.com/products/switches/slide-switches/js",
+      "BOM Notes": "Switch only regulator-enable signal; mechanical slider access remains enclosure task.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          172.597,
+          163.093
+        ],
+        "size": [
+          0.9,
+          0.9
+        ],
+        "drill": [
+          0.9,
+          0.9
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          172.597,
+          156.293
+        ],
+        "size": [
+          0.9,
+          0.9
+        ],
+        "drill": [
+          0.9,
+          0.9
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          169.847,
+          162.193
+        ],
+        "size": [
+          1.25,
+          2.5
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          169.847,
+          159.693
+        ],
+        "size": [
+          1.25,
+          2.5
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/REG_EN"
+      },
+      {
+        "number": "3",
+        "xy": [
+          169.847,
+          157.193
+        ],
+        "size": [
+          1.25,
+          2.5
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(SW1-C-Pad3)"
+      }
+    ]
+  },
+  {
+    "ref": "R1",
+    "value": "4.7k",
+    "xy": [
+      131.5,
+      119.0
+    ],
+    "angle": 0.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R1",
+      "Value": "4.7k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0603FR-074K7L",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-074K7L",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          130.675,
+          119.0
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          132.325,
+          119.0
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/CODEC_SCL"
+      }
+    ]
+  },
+  {
+    "ref": "C2",
+    "value": "100nF",
+    "xy": [
+      139.5,
+      116.4
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C2",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "100V",
+      "MPN": "GRM188R72A104KA35D",
+      "Manufacturer": "Murata",
+      "Ratings": "100 nF;10%;0603;maximum height0.90mm",
+      "BOM Source": "https://media.digikey.com/pdf/Data%20Sheets/Murata%20PDFs/GRM188R72A104KA35.pdf",
+      "BOM Notes": "Current active replacement: unchanged100nF/X7R/10%/0603;100V rating replaces50V. Manufacturer package/dimensions checked. Existing copper/mask/paste lands and connections retained.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          138.725,
+          116.4
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          140.275,
+          116.4
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C21",
+    "value": "100nF",
+    "xy": [
+      139.25,
+      163.5
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C21",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "100V",
+      "MPN": "GRM188R72A104KA35D",
+      "Manufacturer": "Murata",
+      "Ratings": "100 nF;10%;0603;maximum height0.90mm",
+      "BOM Source": "https://media.digikey.com/pdf/Data%20Sheets/Murata%20PDFs/GRM188R72A104KA35.pdf",
+      "BOM Notes": "Current active replacement: unchanged100nF/X7R/10%/0603;100V rating replaces50V. Manufacturer package/dimensions checked. Existing copper/mask/paste lands and connections retained.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          138.475,
+          163.5
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/VBAT"
+      },
+      {
+        "number": "2",
+        "xy": [
+          140.025,
+          163.5
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C19",
+    "value": "22uF",
+    "xy": [
+      151.2,
+      161.3
+    ],
+    "angle": 180.0,
+    "fp": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Reference": "C19",
+      "Value": "22uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "GRM21BR61E226ME44L",
+      "Manufacturer": "Murata",
+      "Ratings": "22uF;20%;0805;max1.45mm",
+      "Voltage Rating": "25V",
+      "Dielectric": "X5R",
+      "BOM Source": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/196/GRM21BR61E226ME44_5F00_EC_5F00_22uF_5F00_0805.pdf",
+      "BOM Notes": "Battery output: typical curve about12uF at4.2V before tolerance/temperature/aging. Improves stability margin over original4.7uF0603. Prototype validation still required.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          152.15,
+          161.3
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          150.25,
+          161.3
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/VBAT"
+      }
+    ]
+  },
+  {
+    "ref": "C4",
+    "value": "100nF",
+    "xy": [
+      132.0,
+      111.7
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C4",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "100V",
+      "MPN": "GRM188R72A104KA35D",
+      "Manufacturer": "Murata",
+      "Ratings": "100 nF;10%;0603;maximum height0.90mm",
+      "BOM Source": "https://media.digikey.com/pdf/Data%20Sheets/Murata%20PDFs/GRM188R72A104KA35.pdf",
+      "BOM Notes": "Current active replacement: unchanged100nF/X7R/10%/0603;100V rating replaces50V. Manufacturer package/dimensions checked. Existing copper/mask/paste lands and connections retained.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          132.0,
+          112.475
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          132.0,
+          110.925
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "U1",
+    "value": "nRF54L15-QFXX",
+    "xy": [
+      107.436,
+      125.378
+    ],
+    "angle": 90.0,
+    "fp": "Package_DFN_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP4.6x4.6mm_ThermalVias",
+    "fields": {
+      "Reference": "U1",
+      "Value": "nRF54L15-QFXX",
+      "Datasheet": "https://docs.nordicsemi.com/bundle/ps_nrf54L15",
+      "Description": "nRF54L Dual Core Multiprotocol BLE SoC",
+      "KiLib_Generator": "package/no_lead",
+      "Manufacturer": "Nordic Semiconductor",
+      "MPN": "NRF54L15-QFAA-R",
+      "Ratings": "QFN48;6x6mm;exposed ground pad",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/chapters/ref_circuitry.html-concept_refcircuit_config_1",
+      "BOM Notes": "Existing package retained; no substitution to CSP package.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          105.906,
+          126.908
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          107.436,
+          126.908
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          108.966,
+          126.908
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          105.906,
+          125.378
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          107.436,
+          125.378
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          108.966,
+          125.378
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          105.906,
+          123.848
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          107.436,
+          123.848
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          108.966,
+          123.848
+        ],
+        "size": [
+          1.24,
+          1.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          105.236,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.00-Pad1)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          105.636,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.01-Pad2)"
+      },
+      {
+        "number": "3",
+        "xy": [
+          106.036,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.02-Pad3)"
+      },
+      {
+        "number": "4",
+        "xy": [
+          106.436,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/AUDIO_BCLK"
+      },
+      {
+        "number": "5",
+        "xy": [
+          106.836,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/AUDIO_LRCK"
+      },
+      {
+        "number": "6",
+        "xy": [
+          107.236,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/AUDIO_FROM_ADC"
+      },
+      {
+        "number": "7",
+        "xy": [
+          107.636,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/CODEC_SCL"
+      },
+      {
+        "number": "8",
+        "xy": [
+          108.036,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/CODEC_SDA"
+      },
+      {
+        "number": "9",
+        "xy": [
+          108.436,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.08-Pad9)"
+      },
+      {
+        "number": "10",
+        "xy": [
+          108.836,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "11",
+        "xy": [
+          109.236,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.00-Pad11)"
+      },
+      {
+        "number": "12",
+        "xy": [
+          109.636,
+          128.328
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.01-Pad12)"
+      },
+      {
+        "number": "13",
+        "xy": [
+          110.386,
+          127.578
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.02-Pad13)"
+      },
+      {
+        "number": "14",
+        "xy": [
+          110.386,
+          127.178
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.03-Pad14)"
+      },
+      {
+        "number": "15",
+        "xy": [
+          110.386,
+          126.778
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.04-Pad15)"
+      },
+      {
+        "number": "16",
+        "xy": [
+          110.386,
+          126.378
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.05-Pad16)"
+      },
+      {
+        "number": "17",
+        "xy": [
+          110.386,
+          125.978
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.06-Pad17)"
+      },
+      {
+        "number": "18",
+        "xy": [
+          110.386,
+          125.578
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.07-Pad18)"
+      },
+      {
+        "number": "19",
+        "xy": [
+          110.386,
+          125.178
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.08-Pad19)"
+      },
+      {
+        "number": "20",
+        "xy": [
+          110.386,
+          124.778
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.09-Pad20)"
+      },
+      {
+        "number": "21",
+        "xy": [
+          110.386,
+          124.378
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P2.10-Pad21)"
+      },
+      {
+        "number": "22",
+        "xy": [
+          110.386,
+          123.978
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "23",
+        "xy": [
+          110.386,
+          123.578
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P0.00-Pad23)"
+      },
+      {
+        "number": "24",
+        "xy": [
+          110.386,
+          123.178
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P0.01-Pad24)"
+      },
+      {
+        "number": "25",
+        "xy": [
+          109.636,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(J1-Pin_2)"
+      },
+      {
+        "number": "26",
+        "xy": [
+          109.236,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(J1-Pin_4)"
+      },
+      {
+        "number": "27",
+        "xy": [
+          108.836,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P0.02-Pad27)"
+      },
+      {
+        "number": "28",
+        "xy": [
+          108.436,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P0.03-Pad28)"
+      },
+      {
+        "number": "29",
+        "xy": [
+          108.036,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P0.04-Pad29)"
+      },
+      {
+        "number": "30",
+        "xy": [
+          107.636,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-~{RESET})"
+      },
+      {
+        "number": "31",
+        "xy": [
+          107.236,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-ANT)"
+      },
+      {
+        "number": "32",
+        "xy": [
+          106.836,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "33",
+        "xy": [
+          106.436,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECA)"
+      },
+      {
+        "number": "34",
+        "xy": [
+          106.036,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-XC1)"
+      },
+      {
+        "number": "35",
+        "xy": [
+          105.636,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-XC2)"
+      },
+      {
+        "number": "36",
+        "xy": [
+          105.236,
+          122.428
+        ],
+        "size": [
+          0.8,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "37",
+        "xy": [
+          104.486,
+          123.178
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.09-Pad37)"
+      },
+      {
+        "number": "38",
+        "xy": [
+          104.486,
+          123.578
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.10-Pad38)"
+      },
+      {
+        "number": "39",
+        "xy": [
+          104.486,
+          123.978
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.11-Pad39)"
+      },
+      {
+        "number": "40",
+        "xy": [
+          104.486,
+          124.378
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.12-Pad40)"
+      },
+      {
+        "number": "41",
+        "xy": [
+          104.486,
+          124.778
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.13-Pad41)"
+      },
+      {
+        "number": "42",
+        "xy": [
+          104.486,
+          125.178
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U1-P1.14-Pad42)"
+      },
+      {
+        "number": "43",
+        "xy": [
+          104.486,
+          125.578
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECA)"
+      },
+      {
+        "number": "44",
+        "xy": [
+          104.486,
+          125.978
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "45",
+        "xy": [
+          104.486,
+          126.378
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECD)"
+      },
+      {
+        "number": "46",
+        "xy": [
+          104.486,
+          126.778
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DCC)"
+      },
+      {
+        "number": "47",
+        "xy": [
+          104.486,
+          127.178
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "48",
+        "xy": [
+          104.486,
+          127.578
+        ],
+        "size": [
+          0.2,
+          0.8
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "49",
+        "xy": [
+          105.636,
+          127.178
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          106.836,
+          127.178
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          108.036,
+          127.178
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          109.236,
+          127.178
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          105.636,
+          125.978
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          106.836,
+          125.978
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          108.036,
+          125.978
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          109.236,
+          125.978
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          107.436,
+          125.378
+        ],
+        "size": [
+          4.1,
+          4.1
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          107.436,
+          125.378
+        ],
+        "size": [
+          4.6,
+          4.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          105.636,
+          124.778
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          106.836,
+          124.778
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          108.036,
+          124.778
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          109.236,
+          124.778
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          105.636,
+          123.578
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          106.836,
+          123.578
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          108.036,
+          123.578
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "49",
+        "xy": [
+          109.236,
+          123.578
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.2,
+          0.2
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R10",
+    "value": "0\u03a9",
+    "xy": [
+      108.253,
+      113.314
+    ],
+    "angle": -90.0,
+    "fp": "Resistor_SMD:R_0201_0603Metric",
+    "fields": {
+      "Reference": "R10",
+      "Value": "0\u03a9",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0201JR-070RL",
+      "Manufacturer": "Yageo",
+      "Ratings": "0ohm jumper;0201",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0201JR-070RL",
+      "BOM Notes": "Initial RF series jumper; RF parasitics/tuning remain measurement work.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          108.253,
+          112.969
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          108.253,
+          113.659
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          108.253,
+          112.994
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(AE1-A)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          108.253,
+          113.634
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/RF_OUT"
+      }
+    ]
+  },
+  {
+    "ref": "C12",
+    "value": "100nF",
+    "xy": [
+      104.0,
+      121.7
+    ],
+    "angle": 180.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C12",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Ceramic MLCC, 100nF, X7R, 10V, \u00b110%, 0201 imperial (0603 metric)",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R (Murata)",
+      "Voltage Rating": "16V",
+      "Tolerance": "\u00b110%",
+      "Package": "0201 imperial (0603 metric)",
+      "MPN": "GRM033Z71C104KE14D",
+      "Manufacturer": "Murata",
+      "Ratings": "100nF;10%;0201;max0.33mm",
+      "BOM Source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM033Z71C104KE14-01A.pdf",
+      "BOM Notes": "Murata temperature test includes applied DC bias; distinguish from zero-bias EIA designation.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          104.345,
+          121.7
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          103.655,
+          121.7
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          104.32,
+          121.7
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          103.68,
+          121.7
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "L4",
+    "value": "3.5nH",
+    "xy": [
+      107.447,
+      118.952
+    ],
+    "angle": 90.0,
+    "fp": "Inductor_SMD:L_0201_0603Metric",
+    "fields": {
+      "Reference": "L4",
+      "Value": "3.5nH",
+      "Datasheet": "",
+      "Description": "Inductor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Tolerance": "\u00b10.1 nH",
+      "Current Rating": "\u2265500 mA",
+      "DC Resistance (DCR)": "\u22640.17 \u03a9",
+      "Package": "0201 imperial / 0603 metric",
+      "Quality Factor": "",
+      "Self-Resonant Frequency (SRF)": "",
+      "MPN": "LQP03HQ3N5B02D",
+      "Manufacturer": "Murata",
+      "Ratings": "3.5nH;0.1nH;500mA;DCR0.17ohm max;0201",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-ind-s-2602.ashx?cvid=20260515010000000000&la=en-gb",
+      "BOM Notes": "Exact Nordic specified RF base part.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          107.447,
+          119.297
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          107.447,
+          118.607
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          107.447,
+          119.272
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C24-Pad2)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          107.447,
+          118.632
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C25-Pad2)"
+      }
+    ]
+  },
+  {
+    "ref": "R6",
+    "value": "10k",
+    "xy": [
+      152.9,
+      155.3
+    ],
+    "angle": 0.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R6",
+      "Value": "10k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0603FR-0710KL",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          152.075,
+          155.3
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U3-PROG)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          153.725,
+          155.3
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R2",
+    "value": "4.7k",
+    "xy": [
+      135.0,
+      119.0
+    ],
+    "angle": 0.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R2",
+      "Value": "4.7k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0603FR-074K7L",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-074K7L",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          134.175,
+          119.0
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          135.825,
+          119.0
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/CODEC_SDA"
+      }
+    ]
+  },
+  {
+    "ref": "R7",
+    "value": "100k",
+    "xy": [
+      130.5,
+      159.8
+    ],
+    "angle": -90.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R7",
+      "Value": "100k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0603FR-07100KL",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07100KL",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          130.5,
+          158.975
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/VBAT"
+      },
+      {
+        "number": "2",
+        "xy": [
+          130.5,
+          160.625
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/REG_EN"
+      }
+    ]
+  },
+  {
+    "ref": "U2",
+    "value": "TAC5112IRGER",
+    "xy": [
+      135.0,
+      115.7
+    ],
+    "angle": -90.0,
+    "fp": "Audio_Transceiver_TI_Candidates:TAC5112_RGE0024R_TI_Example_Candidate",
+    "fields": {
+      "Reference": "U2",
+      "Value": "TAC5112IRGER",
+      "Datasheet": "https://www.ti.com/lit/gpn/tac5112",
+      "Description": "",
+      "Manufacturer": "Texas Instruments",
+      "MPN": "TAC5112IRGER",
+      "Ratings": "24signal lands plusEP/corner grounds;RGE4x4mm",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.ti.com/lit/ds/symlink/tac5112.pdf",
+      "BOM Notes": "Use installed TI example footprint; low-volume cut tape rather than purchasing whole3000 reel.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          135.57,
+          115.13
+        ],
+        "size": [
+          0.94,
+          0.94
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          134.43,
+          115.13
+        ],
+        "size": [
+          0.94,
+          0.94
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          135.57,
+          116.27
+        ],
+        "size": [
+          0.94,
+          0.94
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          134.43,
+          116.27
+        ],
+        "size": [
+          0.94,
+          0.94
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          136.25,
+          113.8
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U2-DREG)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          135.75,
+          113.8
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/AUDIO_BCLK"
+      },
+      {
+        "number": "3",
+        "xy": [
+          135.25,
+          113.8
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/AUDIO_LRCK"
+      },
+      {
+        "number": "4",
+        "xy": [
+          134.75,
+          113.8
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/AUDIO_FROM_ADC"
+      },
+      {
+        "number": "5",
+        "xy": [
+          134.25,
+          113.8
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-DIN-Pad5)"
+      },
+      {
+        "number": "6",
+        "xy": [
+          133.75,
+          113.8
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "7",
+        "xy": [
+          133.1,
+          114.45
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/CODEC_SCL"
+      },
+      {
+        "number": "8",
+        "xy": [
+          133.1,
+          114.95
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/CODEC_SDA"
+      },
+      {
+        "number": "9",
+        "xy": [
+          133.1,
+          115.45
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-GPIO1-Pad9)"
+      },
+      {
+        "number": "10",
+        "xy": [
+          133.1,
+          115.95
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-GPIO2-Pad10)"
+      },
+      {
+        "number": "11",
+        "xy": [
+          133.1,
+          116.45
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-GPO1-Pad11)"
+      },
+      {
+        "number": "12",
+        "xy": [
+          133.1,
+          116.95
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/CODEC_CCLK"
+      },
+      {
+        "number": "13",
+        "xy": [
+          133.75,
+          117.6
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "14",
+        "xy": [
+          134.25,
+          117.6
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-MICBIAS-Pad14)"
+      },
+      {
+        "number": "15",
+        "xy": [
+          134.75,
+          117.6
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "ADC_IN1P"
+      },
+      {
+        "number": "16",
+        "xy": [
+          135.25,
+          117.6
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-IN1M-Pad16)"
+      },
+      {
+        "number": "17",
+        "xy": [
+          135.75,
+          117.6
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-IN2P-Pad17)"
+      },
+      {
+        "number": "18",
+        "xy": [
+          136.25,
+          117.6
+        ],
+        "size": [
+          0.6,
+          0.24
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-IN2M-Pad18)"
+      },
+      {
+        "number": "19",
+        "xy": [
+          136.9,
+          116.95
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-OUT1M-Pad19)"
+      },
+      {
+        "number": "20",
+        "xy": [
+          136.9,
+          116.45
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-OUT1P-Pad20)"
+      },
+      {
+        "number": "21",
+        "xy": [
+          136.9,
+          115.95
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-OUT2P-Pad21)"
+      },
+      {
+        "number": "22",
+        "xy": [
+          136.9,
+          115.45
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(U2-OUT2M-Pad22)"
+      },
+      {
+        "number": "23",
+        "xy": [
+          136.9,
+          114.95
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "24",
+        "xy": [
+          136.9,
+          114.45
+        ],
+        "size": [
+          0.24,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U2-VREF)"
+      },
+      {
+        "number": "25",
+        "xy": [
+          135.0,
+          115.7
+        ],
+        "size": [
+          2.1,
+          2.1
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "26",
+        "xy": [
+          136.725,
+          113.975
+        ],
+        "size": [
+          0.25,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "27",
+        "xy": [
+          133.275,
+          113.975
+        ],
+        "size": [
+          0.25,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "28",
+        "xy": [
+          133.275,
+          117.425
+        ],
+        "size": [
+          0.25,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "29",
+        "xy": [
+          136.725,
+          117.425
+        ],
+        "size": [
+          0.25,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R17",
+    "value": "47k",
+    "xy": [
+      162.0,
+      116.5
+    ],
+    "angle": 90.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R17",
+      "Value": "47k",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          162.0,
+          117.325
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/VBIAS"
+      },
+      {
+        "number": "2",
+        "xy": [
+          162.0,
+          115.675
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C36",
+    "value": "100nF X7R",
+    "xy": [
+      148.2,
+      113.95
+    ],
+    "angle": 180.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C36",
+      "Value": "100nF X7R",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          148.975,
+          113.95
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          147.425,
+          113.95
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C25",
+    "value": "2.0pF",
+    "xy": [
+      107.114,
+      117.712
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C25",
+      "Value": "2.0pF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor, NP0/C0G ceramic; \u00b10.05 pF; \u226525 V",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "C0G",
+      "Tolerance": "\u00b10.05 pF",
+      "Voltage Rating": "25V",
+      "Package": "0201 imperial / 0603 metric",
+      "Quality Factor": "",
+      "Self-Resonant Frequency (SRF)": "",
+      "MPN": "GJM0335C1E2R0WB01D",
+      "Manufacturer": "Murata",
+      "Ratings": "2.0pF;0.05pF;0201;high-Q",
+      "BOM Source": "https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/chapters/ref_circuitry.html-concept_refcircuit_config_1",
+      "BOM Notes": "Exact Nordic specified base part; preserve bottom-only ground return.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          106.769,
+          117.712
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          107.459,
+          117.712
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          106.794,
+          117.712
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          107.434,
+          117.712
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C25-Pad2)"
+      }
+    ]
+  },
+  {
+    "ref": "C23",
+    "value": "10uF",
+    "xy": [
+      145.5,
+      160.2
+    ],
+    "angle": -90.0,
+    "fp": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Reference": "C23",
+      "Value": "10uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "10V",
+      "MPN": "GRM21BR71A106KA73L",
+      "Manufacturer": "Murata",
+      "Ratings": "10uF;10%;0805;max1.4mm",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Check DC-bias/AC conditions; nominal10uF retained. Regulator has two10uF output capacitors.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          145.5,
+          159.25
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          145.5,
+          161.15
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C15",
+    "value": "100nF",
+    "xy": [
+      104.486,
+      130.0
+    ],
+    "angle": -90.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C15",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Ceramic MLCC, 100nF, X7R, 10V, \u00b110%, 0201 imperial (0603 metric)",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R (Murata)",
+      "Voltage Rating": "16V",
+      "Tolerance": "\u00b110%",
+      "Package": "0201 imperial (0603 metric)",
+      "MPN": "GRM033Z71C104KE14D",
+      "Manufacturer": "Murata",
+      "Ratings": "100nF;10%;0201;max0.33mm",
+      "BOM Source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM033Z71C104KE14-01A.pdf",
+      "BOM Notes": "Murata temperature test includes applied DC bias; distinguish from zero-bias EIA designation.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          104.486,
+          129.655
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          104.486,
+          130.345
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          104.486,
+          129.68
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          104.486,
+          130.32
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R3",
+    "value": "10k",
+    "xy": [
+      124.0,
+      119.0
+    ],
+    "angle": 0.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R3",
+      "Value": "10k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0603FR-0710KL",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          123.175,
+          119.0
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          124.825,
+          119.0
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(Y1-OE)"
+      }
+    ]
+  },
+  {
+    "ref": "C13",
+    "value": "100nF",
+    "xy": [
+      108.836,
+      130.1
+    ],
+    "angle": -90.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C13",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Ceramic MLCC, 100nF, X7R, 10V, \u00b110%, 0201 imperial (0603 metric)",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R (Murata)",
+      "Voltage Rating": "16V",
+      "Tolerance": "\u00b110%",
+      "Package": "0201 imperial (0603 metric)",
+      "MPN": "GRM033Z71C104KE14D",
+      "Manufacturer": "Murata",
+      "Ratings": "100nF;10%;0201;max0.33mm",
+      "BOM Source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM033Z71C104KE14-01A.pdf",
+      "BOM Notes": "Murata temperature test includes applied DC bias; distinguish from zero-bias EIA designation.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          108.836,
+          129.755
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          108.836,
+          130.445
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          108.836,
+          129.78
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          108.836,
+          130.42
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R8",
+    "value": "100k",
+    "xy": [
+      125.0,
+      160.0
+    ],
+    "angle": 90.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R8",
+      "Value": "100k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0603FR-07100KL",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07100KL",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          125.0,
+          160.825
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      },
+      {
+        "number": "2",
+        "xy": [
+          125.0,
+          159.175
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "D1",
+    "value": "LED",
+    "xy": [
+      167.0,
+      155.2
+    ],
+    "angle": 0.0,
+    "fp": "LED_SMD:LED_0603_1608Metric",
+    "fields": {
+      "Reference": "D1",
+      "Value": "LED",
+      "Datasheet": "",
+      "Description": "Light emitting diode",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Sim.Pins": "1=K 2=A",
+      "Manufacturer": "Kingbright",
+      "MPN": "APT1608SURCK",
+      "Color": "Red",
+      "Ratings": "0603 red LED",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.kingbrightusa.com/images/catalog/spec/apt1608surck.pdf",
+      "BOM Notes": "Check cathode marking against KiCad pad1 K;2.2k series limits current to low mA.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          166.2125,
+          155.2
+        ],
+        "size": [
+          0.875,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(D1-K)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          167.7875,
+          155.2
+        ],
+        "size": [
+          0.875,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(D1-A)"
+      }
+    ]
+  },
+  {
+    "ref": "C6",
+    "value": "100nF",
+    "xy": [
+      136.75,
+      111.7
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C6",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "100V",
+      "MPN": "GRM188R72A104KA35D",
+      "Manufacturer": "Murata",
+      "Ratings": "100 nF;10%;0603;maximum height0.90mm",
+      "BOM Source": "https://media.digikey.com/pdf/Data%20Sheets/Murata%20PDFs/GRM188R72A104KA35.pdf",
+      "BOM Notes": "Current active replacement: unchanged100nF/X7R/10%/0603;100V rating replaces50V. Manufacturer package/dimensions checked. Existing copper/mask/paste lands and connections retained.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          136.75,
+          112.475
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U2-DREG)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          136.75,
+          110.925
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "AE1",
+    "value": "Antenna_Shield",
+    "xy": [
+      111.6466,
+      110.0705
+    ],
+    "angle": 0.0,
+    "fp": "Receiver_v3:IFA_SWRU120D_GroundedRoot_Prototype",
+    "fields": {
+      "Reference": "AE1",
+      "Value": "Antenna_Shield",
+      "Datasheet": "",
+      "Description": "Antenna with extra pin for shielding",
+      "MPN": "",
+      "Manufacturer": "",
+      "Ratings": "Printed copper antenna",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.ti.com/lit/an/swru120d/swru120d.pdf",
+      "BOM Notes": "Fabricated copper;exclude from purchased BOM and placement list.",
+      "Population": "PRINTED COPPER"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          111.6466,
+          110.0705
+        ],
+        "size": [
+          0.2,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(AE1-A)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          109.35044,
+          109.5879
+        ],
+        "size": [
+          0.5,
+          0.5
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C32",
+    "value": "100nF film",
+    "xy": [
+      165.0,
+      113.5
+    ],
+    "angle": 180.0,
+    "fp": "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2",
+    "fields": {
+      "Reference": "C32",
+      "Value": "100nF film",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "capacitor/THT/other",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          165.0,
+          113.5
+        ],
+        "size": [
+          1.6,
+          1.6
+        ],
+        "drill": [
+          0.8,
+          0.8
+        ],
+        "net": "/Guitar input/GUITAR_TIP"
+      },
+      {
+        "number": "2",
+        "xy": [
+          160.0,
+          113.5
+        ],
+        "size": [
+          1.6,
+          1.6
+        ],
+        "drill": [
+          0.8,
+          0.8
+        ],
+        "net": "Net-(C32-Pad2)"
+      }
+    ]
+  },
+  {
+    "ref": "R9",
+    "value": "2.2k",
+    "xy": [
+      167.195,
+      157.6
+    ],
+    "angle": 90.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R9",
+      "Value": "2.2k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0603FR-072K2L",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K2L",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          167.195,
+          158.425
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(D1-A)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          167.195,
+          156.775
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      }
+    ]
+  },
+  {
+    "ref": "C31",
+    "value": "3.9pF",
+    "xy": [
+      109.334,
+      120.354
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C31",
+      "Value": "3.9pF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "C0G",
+      "Tolerance": "\u00b10.25 pF",
+      "Voltage Rating": "50V",
+      "MPN": "GRM0335C1H3R9CA01D",
+      "Manufacturer": "Murata",
+      "Ratings": "3.9pF;0.25pF;0201",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Meets Nordic RESET-cap reference specification.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          108.989,
+          120.354
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          109.679,
+          120.354
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          109.014,
+          120.354
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-~{RESET})"
+      },
+      {
+        "number": "2",
+        "xy": [
+          109.654,
+          120.354
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R12",
+    "value": "10M",
+    "xy": [
+      174.5,
+      119.0
+    ],
+    "angle": 90.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R12",
+      "Value": "10M",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          174.5,
+          119.825
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/GUITAR_TIP"
+      },
+      {
+        "number": "2",
+        "xy": [
+          174.5,
+          118.175
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "U4",
+    "value": "TPS63031DSK",
+    "xy": [
+      139.0,
+      161.0
+    ],
+    "angle": -90.0,
+    "fp": "Audio_Transceiver_TI_Candidates:TPS63031_DSK0010A_TI_Example_Candidate",
+    "fields": {
+      "Reference": "U4",
+      "Value": "TPS63031DSK",
+      "Datasheet": "http://www.ti.com/lit/ds/symlink/tps63031.pdf",
+      "Description": "Buck-Boost Converter, 1.8-5.5V Input Voltage, 1A Switch Current, 3.3V Output Voltage, VSON-10 (DSK0010A)",
+      "MPN": "TPS63031DSKR",
+      "Manufacturer": "Texas Instruments",
+      "Ratings": "Fixed3.3V;DSK10;2.5x2.5mm",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.ti.com/lit/ds/symlink/tps63031.pdf",
+      "BOM Notes": "Fixed3.3V variant;TPS63030 is not a drop-in functional substitution.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          139.545,
+          161.0
+        ],
+        "size": [
+          1.13,
+          0.89
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          138.455,
+          161.0
+        ],
+        "size": [
+          1.13,
+          0.89
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          140.0,
+          159.85
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          139.5,
+          159.85
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U4-L2)"
+      },
+      {
+        "number": "3",
+        "xy": [
+          139.0,
+          159.85
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "4",
+        "xy": [
+          138.5,
+          159.85
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U4-L1)"
+      },
+      {
+        "number": "5",
+        "xy": [
+          138.0,
+          159.85
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/VBAT"
+      },
+      {
+        "number": "6",
+        "xy": [
+          138.0,
+          162.15
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/REG_EN"
+      },
+      {
+        "number": "7",
+        "xy": [
+          138.5,
+          162.15
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/VBAT"
+      },
+      {
+        "number": "8",
+        "xy": [
+          139.0,
+          162.15
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/VBAT"
+      },
+      {
+        "number": "9",
+        "xy": [
+          139.5,
+          162.15
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "10",
+        "xy": [
+          140.0,
+          162.15
+        ],
+        "size": [
+          0.6,
+          0.25
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "11",
+        "xy": [
+          139.0,
+          161.0
+        ],
+        "size": [
+          1.2,
+          2.0
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C27",
+    "value": "DNP",
+    "xy": [
+      107.933,
+      112.234
+    ],
+    "angle": 0.0,
+    "fp": "Receiver_v3:C_0201_0603Metric_DNP_NoPaste",
+    "fields": {
+      "Reference": "C27",
+      "Value": "DNP",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "C0G when populated",
+      "Voltage Rating": "25V minimum when populated",
+      "Package": "0201 imperial / 0603 metric",
+      "Field8": "",
+      "MPN": "",
+      "Manufacturer": "",
+      "Ratings": "0201 tuning reserve",
+      "BOM Source": "https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/chapters/ref_circuitry.html-concept_refcircuit_config_1",
+      "BOM Notes": "Initial prototype DNP tuning position. Custom footprint retains exact stock copper/mask lands and removes only two paste-only pads. No stencil deposits; hand tuning later if measurements require.",
+      "Population": "DNP"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          107.613,
+          112.234
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          108.253,
+          112.234
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(AE1-A)"
+      }
+    ]
+  },
+  {
+    "ref": "R4",
+    "value": "5.1k",
+    "xy": [
+      158.8,
+      155.2
+    ],
+    "angle": 0.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R4",
+      "Value": "5.1k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Tolerance": "\u00b11%",
+      "MPN": "RC0603FR-075K1L",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-075K1L",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          157.975,
+          155.2
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(J4-CC1)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          159.625,
+          155.2
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "L3",
+    "value": "2.7nH",
+    "xy": [
+      107.469,
+      120.512
+    ],
+    "angle": 90.0,
+    "fp": "Inductor_SMD:L_0201_0603Metric",
+    "fields": {
+      "Reference": "L3",
+      "Value": "2.7nH",
+      "Datasheet": "",
+      "Description": "Inductor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Tolerance": "\u00b10.1 nH",
+      "Current Rating": "\u2265600 mA",
+      "DC Resistance (DCR)": "\u22640.12 \u03a9",
+      "Package": "0201 imperial / 0603 metric",
+      "Quality Factor": "",
+      "Self-Resonant Frequency (SRF)": "",
+      "MPN": "LQP03HQ2N7B02D",
+      "Manufacturer": "Murata",
+      "Ratings": "2.7nH;0.1nH;600mA;DCR0.12ohm max;0201",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-ind-s-2602.ashx?cvid=20260515010000000000&la=en-gb",
+      "BOM Notes": "Exact Nordic specified RF base part.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          107.469,
+          120.857
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          107.469,
+          120.167
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          107.469,
+          120.832
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-ANT)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          107.469,
+          120.192
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C24-Pad2)"
+      }
+    ]
+  },
+  {
+    "ref": "U3",
+    "value": "MCP73831-2-OT",
+    "xy": [
+      152.0,
+      158.0
+    ],
+    "angle": 0.0,
+    "fp": "Package_TO_SOT_SMD:SOT-23-5",
+    "fields": {
+      "Reference": "U3",
+      "Value": "MCP73831-2-OT",
+      "Datasheet": "http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf",
+      "Description": "Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package",
+      "KiLib_Generator": "package/gullwing",
+      "MPN": "MCP73831T-2ACI/OT",
+      "Manufacturer": "Microchip",
+      "Ratings": "4.20V;AC option;SOT23-5;tape/reel",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.microchip.com/content/dam/mchp/documents/APID/ProductDocuments/DataSheets/MCP73831-Family-Data-Sheet-DS20001984H.pdf",
+      "BOM Notes": "Explicit4.20V battery-regulation variant;10k PROG nominal100mA. Not4.35/4.40/4.50V alternatives.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          150.8625,
+          157.05
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(D1-K)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          150.8625,
+          158.0
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "3",
+        "xy": [
+          150.8625,
+          158.95
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/VBAT"
+      },
+      {
+        "number": "4",
+        "xy": [
+          153.1375,
+          158.95
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      },
+      {
+        "number": "5",
+        "xy": [
+          153.1375,
+          157.05
+        ],
+        "size": [
+          1.325,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U3-PROG)"
+      }
+    ]
+  },
+  {
+    "ref": "R16",
+    "value": "47k",
+    "xy": [
+      160.0,
+      116.5
+    ],
+    "angle": 90.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R16",
+      "Value": "47k",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          160.0,
+          117.325
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          160.0,
+          115.675
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/VBIAS"
+      }
+    ]
+  },
+  {
+    "ref": "C20",
+    "value": "10uF",
+    "xy": [
+      135.0,
+      160.2
+    ],
+    "angle": -90.0,
+    "fp": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Reference": "C20",
+      "Value": "10uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "10V",
+      "MPN": "GRM21BR71A106KA73L",
+      "Manufacturer": "Murata",
+      "Ratings": "10uF;10%;0805;max1.4mm",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Check DC-bias/AC conditions; nominal10uF retained. Regulator has two10uF output capacitors.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          135.0,
+          159.25
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/VBAT"
+      },
+      {
+        "number": "2",
+        "xy": [
+          135.0,
+          161.15
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C28",
+    "value": "DNP",
+    "xy": [
+      107.933,
+      114.714
+    ],
+    "angle": 0.0,
+    "fp": "Receiver_v3:C_0201_0603Metric_DNP_NoPaste",
+    "fields": {
+      "Reference": "C28",
+      "Value": "DNP",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "C0G when populated",
+      "Voltage Rating": "25V minimum when populated",
+      "Package": "0201 imperial / 0603 metric",
+      "Field8": "",
+      "MPN": "",
+      "Manufacturer": "",
+      "Ratings": "0201 tuning reserve",
+      "BOM Source": "https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/chapters/ref_circuitry.html-concept_refcircuit_config_1",
+      "BOM Notes": "Initial prototype DNP tuning position. Custom footprint retains exact stock copper/mask lands and removes only two paste-only pads. No stencil deposits; hand tuning later if measurements require.",
+      "Population": "DNP"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          107.613,
+          114.714
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          108.253,
+          114.714
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/RF_OUT"
+      }
+    ]
+  },
+  {
+    "ref": "C22",
+    "value": "10uF",
+    "xy": [
+      143.0,
+      160.2
+    ],
+    "angle": -90.0,
+    "fp": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Reference": "C22",
+      "Value": "10uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "10V",
+      "MPN": "GRM21BR71A106KA73L",
+      "Manufacturer": "Murata",
+      "Ratings": "10uF;10%;0805;max1.4mm",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Check DC-bias/AC conditions; nominal10uF retained. Regulator has two10uF output capacitors.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          143.0,
+          159.25
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          143.0,
+          161.15
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "L1",
+    "value": "4.7uH",
+    "xy": [
+      102.2,
+      128.2
+    ],
+    "angle": 180.0,
+    "fp": "Inductor_SMD:L_0603_1608Metric",
+    "fields": {
+      "Reference": "L1",
+      "Value": "4.7uH",
+      "Datasheet": "",
+      "Description": "Inductor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Tolerance": "\u00b120%",
+      "Current Rating": ">120 mA",
+      "DC Resistance": "\u2264650 m\u03a9",
+      "Package": "0603 imperial (1608 metric)",
+      "MPN": "MLZ1608M4R7WT000",
+      "Manufacturer": "TDK",
+      "Ratings": "4.7uH;20%;Isat120mA;DCR650mohm max;0603",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=MLZ1608M4R7WT000",
+      "BOM Notes": "Matches Nordic120mA/650mohm specification;350mA temperature-rise reference is not saturation rating.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          102.9875,
+          128.2
+        ],
+        "size": [
+          0.875,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DCC)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          101.4125,
+          128.2
+        ],
+        "size": [
+          0.875,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECD)"
+      }
+    ]
+  },
+  {
+    "ref": "D3",
+    "value": "BAV199",
+    "xy": [
+      156.5,
+      116.5
+    ],
+    "angle": 0.0,
+    "fp": "Package_TO_SOT_SMD:SOT-23",
+    "fields": {
+      "Reference": "D3",
+      "Value": "BAV199",
+      "Datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+      "Description": "",
+      "KiLib_Generator": "package/gullwing",
+      "MPN": "BAV199,215"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          155.5625,
+          115.55
+        ],
+        "size": [
+          1.475,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          155.5625,
+          117.45
+        ],
+        "size": [
+          1.475,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "3",
+        "xy": [
+          157.4375,
+          116.5
+        ],
+        "size": [
+          1.475,
+          0.6
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/BUF_IN"
+      }
+    ]
+  },
+  {
+    "ref": "D2",
+    "value": "PESD5V0U1BA",
+    "xy": [
+      170.5,
+      119.0
+    ],
+    "angle": 0.0,
+    "fp": "Diode_SMD:D_SOD-323",
+    "fields": {
+      "Reference": "D2",
+      "Value": "PESD5V0U1BA",
+      "Datasheet": "https://assets.nexperia.com/documents/data-sheet/PESD5V0U1BA_BB_BL.pdf",
+      "Description": "",
+      "MPN": "PESD5V0U1BA,115"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          169.45,
+          119.0
+        ],
+        "size": [
+          0.6,
+          0.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/GUITAR_TIP"
+      },
+      {
+        "number": "2",
+        "xy": [
+          171.55,
+          119.0
+        ],
+        "size": [
+          0.6,
+          0.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C3",
+    "value": "10uF",
+    "xy": [
+      139.5,
+      118.6
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Reference": "C3",
+      "Value": "10uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "10V",
+      "MPN": "GRM21BR71A106KA73L",
+      "Manufacturer": "Murata",
+      "Ratings": "10uF;10%;0805;max1.4mm",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Check DC-bias/AC conditions; nominal10uF retained. Regulator has two10uF output capacitors.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          138.55,
+          118.6
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          140.45,
+          118.6
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R5",
+    "value": "5.1k",
+    "xy": [
+      163.2,
+      155.2
+    ],
+    "angle": 180.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R5",
+      "Value": "5.1k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Tolerance": "\u00b11%",
+      "MPN": "RC0603FR-075K1L",
+      "Manufacturer": "Yageo",
+      "Ratings": "1%;0.1W;0603",
+      "Voltage Rating": "75V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-075K1L",
+      "BOM Notes": "All branch dissipation below0.1W at intended rails; R4/R5 are independent CC pulldowns.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          164.025,
+          155.2
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          162.375,
+          155.2
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(J4-CC2)"
+      }
+    ]
+  },
+  {
+    "ref": "C18",
+    "value": "10uF",
+    "xy": [
+      154.2,
+      161.3
+    ],
+    "angle": -90.0,
+    "fp": "Capacitor_SMD:C_0805_2012Metric",
+    "fields": {
+      "Reference": "C18",
+      "Value": "10uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "GRM21BR61H106KE43L",
+      "Manufacturer": "Murata",
+      "Ratings": "10uF;10%;0805;max1.45mm",
+      "Voltage Rating": "50V",
+      "Dielectric": "X5R",
+      "BOM Source": "https://media.ret.hu/datasheet/GRM21BR61H106KE43.pdf",
+      "BOM Notes": "USB input: manufacturer typical curve about6.4uF at5V before tolerance/temperature/aging. Nominal10uF limits added attach capacitance. Effective minimum and USB inrush require prototype validation; not a guaranteed worst-case capacitance.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          154.2,
+          160.35
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          154.2,
+          162.25
+        ],
+        "size": [
+          1.0,
+          1.45
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      }
+    ]
+  },
+  {
+    "ref": "R11",
+    "value": "1k",
+    "xy": [
+      109.333,
+      119.48
+    ],
+    "angle": 0.0,
+    "fp": "Resistor_SMD:R_0201_0603Metric",
+    "fields": {
+      "Reference": "R11",
+      "Value": "1k",
+      "Datasheet": "",
+      "Description": "Resistor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": "RC0201FR-071KL",
+      "Manufacturer": "Yageo",
+      "Ratings": "1k;1%;0.05W;0201",
+      "Voltage Rating": "25V",
+      "Dielectric": "",
+      "BOM Source": "https://yageogroup.com/component-documentation/download/specsheet/RC0201FR-071KL",
+      "BOM Notes": "",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          108.988,
+          119.48
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          109.678,
+          119.48
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          109.013,
+          119.48
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-~{RESET})"
+      },
+      {
+        "number": "2",
+        "xy": [
+          109.653,
+          119.48
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(J1-Pin_10)"
+      }
+    ]
+  },
+  {
+    "ref": "J4",
+    "value": "USB_C_CHARGE",
+    "xy": [
+      161.0,
+      161.325
+    ],
+    "angle": 0.0,
+    "fp": "Receiver_v3:USB4105_GF_A_BodywardLandTrim_70um",
+    "fields": {
+      "Reference": "J4",
+      "Value": "USB_C_CHARGE",
+      "Datasheet": "https://www.usb.org/sites/default/files/documents/usb_type-c.zip",
+      "Description": "USB 2.0-only 16P Type-C Receptacle connector",
+      "Manufacturer": "GCT",
+      "MPN": "USB4105-GF-A",
+      "Ratings": "USB-C;USB2.0;16contacts;top SMT;0.95mm stakes",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://gct.co/files/drawings/usb4105.pdf",
+      "BOM Notes": "Use reviewed custom trimmed ground lands; preserve peg/slot geometry.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          158.11,
+          158.72
+        ],
+        "size": [
+          0.65,
+          0.65
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          163.89,
+          158.72
+        ],
+        "size": [
+          0.65,
+          0.65
+        ],
+        "drill": [
+          0.65,
+          0.65
+        ],
+        "net": ""
+      },
+      {
+        "number": "A1",
+        "xy": [
+          157.8,
+          157.61
+        ],
+        "size": [
+          0.6,
+          1.08
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "A4",
+        "xy": [
+          158.6,
+          157.645
+        ],
+        "size": [
+          0.6,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      },
+      {
+        "number": "A5",
+        "xy": [
+          159.75,
+          157.645
+        ],
+        "size": [
+          0.3,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(J4-CC1)"
+      },
+      {
+        "number": "A6",
+        "xy": [
+          160.75,
+          157.645
+        ],
+        "size": [
+          0.3,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(J4-D+-PadA6)"
+      },
+      {
+        "number": "A7",
+        "xy": [
+          161.25,
+          157.645
+        ],
+        "size": [
+          0.3,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(J4-D--PadA7)"
+      },
+      {
+        "number": "A8",
+        "xy": [
+          162.25,
+          157.645
+        ],
+        "size": [
+          0.3,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(J4-SBU1-PadA8)"
+      },
+      {
+        "number": "A9",
+        "xy": [
+          163.4,
+          157.645
+        ],
+        "size": [
+          0.6,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      },
+      {
+        "number": "A12",
+        "xy": [
+          164.2,
+          157.61
+        ],
+        "size": [
+          0.6,
+          1.08
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "B1",
+        "xy": [
+          164.2,
+          157.61
+        ],
+        "size": [
+          0.6,
+          1.08
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "B4",
+        "xy": [
+          163.4,
+          157.645
+        ],
+        "size": [
+          0.6,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      },
+      {
+        "number": "B5",
+        "xy": [
+          162.75,
+          157.645
+        ],
+        "size": [
+          0.3,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(J4-CC2)"
+      },
+      {
+        "number": "B6",
+        "xy": [
+          161.75,
+          157.645
+        ],
+        "size": [
+          0.3,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(J4-D+-PadB6)"
+      },
+      {
+        "number": "B7",
+        "xy": [
+          160.25,
+          157.645
+        ],
+        "size": [
+          0.3,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(J4-D--PadB7)"
+      },
+      {
+        "number": "B8",
+        "xy": [
+          159.25,
+          157.645
+        ],
+        "size": [
+          0.3,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "unconnected-(J4-SBU2-PadB8)"
+      },
+      {
+        "number": "B9",
+        "xy": [
+          158.6,
+          157.645
+        ],
+        "size": [
+          0.6,
+          1.15
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/USB_5V"
+      },
+      {
+        "number": "B12",
+        "xy": [
+          157.8,
+          157.61
+        ],
+        "size": [
+          0.6,
+          1.08
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "SH",
+        "xy": [
+          156.68,
+          158.22
+        ],
+        "size": [
+          1.0,
+          2.1
+        ],
+        "drill": [
+          0.6,
+          1.7
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "SH",
+        "xy": [
+          156.68,
+          162.4
+        ],
+        "size": [
+          1.0,
+          1.8
+        ],
+        "drill": [
+          0.6,
+          1.4
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "SH",
+        "xy": [
+          165.32,
+          158.22
+        ],
+        "size": [
+          1.0,
+          2.1
+        ],
+        "drill": [
+          0.6,
+          1.7
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "SH",
+        "xy": [
+          165.32,
+          162.4
+        ],
+        "size": [
+          1.0,
+          1.8
+        ],
+        "drill": [
+          0.6,
+          1.4
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C26",
+    "value": "0.3 pF",
+    "xy": [
+      107.933,
+      116.114
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C26",
+      "Value": "0.3 pF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "C0G",
+      "Tolerance": "\u00b10.1 pF",
+      "Voltage Rating": "50V",
+      "Package": "0201 imperial / 0603 metric",
+      "MPN": "GJM0335C1HR30WB01D",
+      "Manufacturer": "Murata",
+      "Ratings": "0.3pF;0.1pF;0201;high-Q",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Meets Nordic nominal capacitance/tolerance/voltage.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          107.588,
+          116.114
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          108.278,
+          116.114
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          107.613,
+          116.114
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "2",
+        "xy": [
+          108.253,
+          116.114
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/RF_OUT"
+      }
+    ]
+  },
+  {
+    "ref": "J2",
+    "value": "GUITAR_6.35mm_TS_PANEL",
+    "xy": [
+      173.0,
+      113.0
+    ],
+    "angle": 0.0,
+    "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "fields": {
+      "Reference": "J2",
+      "Value": "GUITAR_6.35mm_TS_PANEL",
+      "Datasheet": "https://www.switchcraft.com/assets/1/24/11_CD.pdf",
+      "Description": "",
+      "KiLib_Generator": "connector/pin_header_socket",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          173.0,
+          113.0
+        ],
+        "size": [
+          1.7,
+          1.7
+        ],
+        "drill": [
+          1.0,
+          1.0
+        ],
+        "net": "/Guitar input/GUITAR_TIP"
+      },
+      {
+        "number": "2",
+        "xy": [
+          173.0,
+          115.54
+        ],
+        "size": [
+          1.7,
+          1.7
+        ],
+        "drill": [
+          1.0,
+          1.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "L2",
+    "value": "1.5uH",
+    "xy": [
+      139.0,
+      157.3
+    ],
+    "angle": 0.0,
+    "fp": "Audio_Transceiver:L_Coilcraft_LPS3015_3.0x3.0mm",
+    "fields": {
+      "Reference": "L2",
+      "Value": "1.5uH",
+      "Datasheet": "",
+      "Description": "Inductor",
+      "Manufacturer": "Coilcraft",
+      "MPN": "LPS3015-152MRC",
+      "Tolerance": "\u00b120%",
+      "DC Resistance (DCR)": "\u22640.10 \u03a9",
+      "Saturation Current": "2.2 A at 10% inductance drop",
+      "Ratings": "1.5uH;20%;DCR0.10ohm max;3x3x1.5mm",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.coilcraft.com/getmedia/5d262731-85ef-4348-8ab4-1044b4fc3cb8/lps3015.pdf",
+      "BOM Notes": "Existing MPN retained; check regulator peak/thermal current, not only average load.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          137.75,
+          157.3
+        ],
+        "size": [
+          0.2,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U4-L1)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          140.25,
+          157.3
+        ],
+        "size": [
+          0.2,
+          0.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U4-L2)"
+      }
+    ]
+  },
+  {
+    "ref": "C29",
+    "value": "10nF",
+    "xy": [
+      102.9,
+      125.1
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C29",
+      "Value": "10nF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Tolerance": "\u00b110%",
+      "Voltage Rating": "16V",
+      "MPN": "GRM033R71C103KE14D",
+      "Manufacturer": "Murata",
+      "Ratings": "10nF;10%;0201",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Meets Nordic nominal reference requirement.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          102.9,
+          125.445
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          102.9,
+          124.755
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          102.9,
+          125.42
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECA)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          102.9,
+          124.78
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C10",
+    "value": "2.2uF",
+    "xy": [
+      102.9,
+      126.6
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C10",
+      "Value": "2.2uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X6T",
+      "Voltage Rating": "2.5V",
+      "Tolerance": "\u00b120%",
+      "Package": "0201 imperial (0603 metric)",
+      "MPN": "GRM033D80E225ME47D",
+      "Manufacturer": "Murata",
+      "Ratings": "2.2uF;20%;0201;max0.39mm",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Matches Nordic QFAA reference capacitance/dielectric/tolerance/voltage; DECA/DECD only, never3V3.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          102.9,
+          126.945
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          102.9,
+          126.255
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          102.9,
+          126.92
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECD)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          102.9,
+          126.28
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C1",
+    "value": "1uF",
+    "xy": [
+      139.5,
+      114.5
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C1",
+      "Value": "1uF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Voltage Rating": "16V",
+      "MPN": "C1608X7R1C105KT000N",
+      "Manufacturer": "TDK",
+      "Ratings": "1 uF;10%;0603;maximum height0.90mm",
+      "BOM Source": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1C105K080AC",
+      "BOM Notes": "Active delivered order code T000N mapped by TDK PCN from engineering characterization code C1608X7R1C105K080AC. Same1uF/X7R/10%/0603;16V replaces10V. Supplier may list engineering code as alias; require this exact TDK specification. VREF connection/lands unchanged.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          138.725,
+          114.5
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U2-VREF)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          140.275,
+          114.5
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "Y1",
+    "value": "12.288MHz",
+    "xy": [
+      127.0,
+      115.8
+    ],
+    "angle": 0.0,
+    "fp": "Oscillator:Oscillator_SMD_SiT_PQFN-4Pin_3.2x2.5mm",
+    "fields": {
+      "Reference": "Y1",
+      "Value": "12.288MHz",
+      "Datasheet": "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet",
+      "Description": "SiTime Low Power Mems programmable oscillator, 1MHz to 110MHz, PQFN-4, 3.2x2.5mm (with output enable pin)",
+      "KiLib_Generator": "crystal_resonator_oscillator",
+      "Manufacturer": "SiTime",
+      "MPN": "SiT8008BC-22-33E-12.288000G",
+      "Ratings": "12.288MHz;3.3V;3.2x2.5mm;OE pin1",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.sitime.com/support/resource-library/datasheets/sit8008-datasheet",
+      "BOM Notes": "Retain exact programmed frequency and OE option. Full code/distributor availability must be confirmed before procurement.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          125.9,
+          116.75
+        ],
+        "size": [
+          1.4,
+          1.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(Y1-OE)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          128.1,
+          116.75
+        ],
+        "size": [
+          1.4,
+          1.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      },
+      {
+        "number": "3",
+        "xy": [
+          128.1,
+          114.85
+        ],
+        "size": [
+          1.4,
+          1.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/CODEC_CCLK"
+      },
+      {
+        "number": "4",
+        "xy": [
+          125.9,
+          114.85
+        ],
+        "size": [
+          1.4,
+          1.2
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      }
+    ]
+  },
+  {
+    "ref": "C14",
+    "value": "100nF",
+    "xy": [
+      112.0,
+      123.978
+    ],
+    "angle": 0.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C14",
+      "Value": "100nF",
+      "Datasheet": "",
+      "Description": "Ceramic MLCC, 100nF, X7R, 10V, \u00b110%, 0201 imperial (0603 metric)",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R (Murata)",
+      "Voltage Rating": "16V",
+      "Tolerance": "\u00b110%",
+      "Package": "0201 imperial (0603 metric)",
+      "MPN": "GRM033Z71C104KE14D",
+      "Manufacturer": "Murata",
+      "Ratings": "100nF;10%;0201;max0.33mm",
+      "BOM Source": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM033Z71C104KE14-01A.pdf",
+      "BOM Notes": "Murata temperature test includes applied DC bias; distinguish from zero-bias EIA designation.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          111.655,
+          123.978
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          112.345,
+          123.978
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          111.68,
+          123.978
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "+3V3"
+      },
+      {
+        "number": "2",
+        "xy": [
+          112.32,
+          123.978
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "R13",
+    "value": "4.7k",
+    "xy": [
+      156.5,
+      113.5
+    ],
+    "angle": 180.0,
+    "fp": "Resistor_SMD:R_0603_1608Metric",
+    "fields": {
+      "Reference": "R13",
+      "Value": "4.7k",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          157.325,
+          113.5
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(C32-Pad2)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          155.675,
+          113.5
+        ],
+        "size": [
+          0.8,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/BUF_IN"
+      }
+    ]
+  },
+  {
+    "ref": "C30",
+    "value": "2.2nF",
+    "xy": [
+      105.9,
+      120.23
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0201_0603Metric",
+    "fields": {
+      "Reference": "C30",
+      "Value": "2.2nF",
+      "Datasheet": "",
+      "Description": "Unpolarized capacitor",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "Dielectric": "X7R",
+      "Tolerance": "\u00b110%",
+      "Voltage Rating": "25V",
+      "MPN": "GRM033R71E222KA12D",
+      "Manufacturer": "Murata",
+      "Ratings": "2.2nF;10%;0201",
+      "BOM Source": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/static-model/component-list-s-mlcc-2608.ashx?cvid=20261106010000000000&la=en-us",
+      "BOM Notes": "Meets Nordic nominal reference requirement; DECRF/DECA.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "",
+        "xy": [
+          105.9,
+          120.575
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "",
+        "xy": [
+          105.9,
+          119.885
+        ],
+        "size": [
+          0.318,
+          0.36
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": ""
+      },
+      {
+        "number": "1",
+        "xy": [
+          105.9,
+          120.55
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "Net-(U1-DECA)"
+      },
+      {
+        "number": "2",
+        "xy": [
+          105.9,
+          119.91
+        ],
+        "size": [
+          0.46,
+          0.4
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "C34",
+    "value": "22uF X5R 10V",
+    "xy": [
+      165.0,
+      116.5
+    ],
+    "angle": 90.0,
+    "fp": "Capacitor_SMD:C_0603_1608Metric",
+    "fields": {
+      "Reference": "C34",
+      "Value": "22uF X5R 10V",
+      "Datasheet": "",
+      "Description": "",
+      "KiLib_Generator": "SMD_2terminal_chip_molded",
+      "MPN": ""
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          165.0,
+          117.275
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "/Guitar input/VBIAS"
+      },
+      {
+        "number": "2",
+        "xy": [
+          165.0,
+          115.725
+        ],
+        "size": [
+          0.9,
+          0.95
+        ],
+        "drill": [
+          0.0,
+          0.0
+        ],
+        "net": "GND"
+      }
+    ]
+  },
+  {
+    "ref": "J3",
+    "value": "BATTERY_1S_LIPO",
+    "xy": [
+      121.0,
+      160.0
+    ],
+    "angle": 180.0,
+    "fp": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+    "fields": {
+      "Reference": "J3",
+      "Value": "BATTERY_1S_LIPO",
+      "Datasheet": "",
+      "Description": "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)",
+      "KiLib_Generator": "connector/JST",
+      "Manufacturer": "JST",
+      "MPN": "B2B-PH-K-S(LF)(SN)",
+      "Ratings": "2pin;2mm pitch;vertical;TH",
+      "Voltage Rating": "",
+      "Dielectric": "",
+      "BOM Source": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+      "BOM Notes": "Actual battery plug polarity must be measured; pad1VBAT,pad2GND.",
+      "Population": "FITTED"
+    },
+    "pads": [
+      {
+        "number": "1",
+        "xy": [
+          121.0,
+          160.0
+        ],
+        "size": [
+          1.2,
+          1.75
+        ],
+        "drill": [
+          0.75,
+          0.75
+        ],
+        "net": "/VBAT"
+      },
+      {
+        "number": "2",
+        "xy": [
+          119.0,
+          160.0
+        ],
+        "size": [
+          1.2,
+          1.75
+        ],
+        "drill": [
+          0.75,
+          0.75
+        ],
+        "net": "GND"
+      }
+    ]
+  }
+]

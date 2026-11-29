@@ -1,0 +1,31 @@
+Transmitter PCB Draft A plan, 2026-11-28
+
+Use the installed two-sheet transmitter schematic/netlist as the electrical
+contract. Create a candidate in this workspace before installing it in Projects.
+Retain the receiver's 77 x 65 mm outline dimensions, four-layer construction,
+RF geometry, MCU/codec/power placement and proven shared copper as a draft basis.
+Close the receiver headphone-jack notch after removing its footprint.
+Keep the existing battery reservation clear of new front-side circuitry.
+Place the wired guitar-jack header and new input circuit in the upper-right
+region, away from the antenna and charger. The panel-jack choice remains
+provisional. This draft does not fix battery/enclosure physical fit.
+
+1. Export the current transmitter netlist, inventory source board geometry,
+   verify footprints/pad numbering and back up source hashes.
+2. Copy the receiver board. Remove headphone circuitry/copper, reassign nets
+   from the transmitter netlist, and remove ground links to unused ADC pins.
+   Retain exposed-pad thermal grounding through its dedicated vias.
+3. Add all new footprints with schematic UUID paths and exact pad-net mapping.
+   Place the input stage and route its signal, bias, supply and ground paths.
+   Reconnect codec DOUT to the reused MCU audio-data route and route IN1P.
+4. Refill zones and run native KiCad DRC with schematic parity. Resolve new
+   shorts, clearance, courtyard, outline, unconnected and parity findings.
+   Check schematic ERC and retained RF/ground-return geometry independently.
+5. Render the resulting board and inspect placement, layer routing and labels.
+   Record exact validation and remaining engineering limits. Install the
+   reviewed board/project with a backup of the existing blank board.
+
+Do not claim hardware performance or fabrication release from native checks.
+Exact new passive part selections and jack/mating connector fit remain open.
+Stackup, impedance and special exposed-pad assembly process retain the
+receiver's supplier-confirmation requirements. No order or publication.

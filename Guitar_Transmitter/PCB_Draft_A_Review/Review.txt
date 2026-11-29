@@ -1,0 +1,91 @@
+TRANSMITTER PCB DRAFT A
+2026-11-28
+
+Open Guitar_Transmitter.kicad_pro, then Guitar_Transmitter.kicad_pcb.
+This is a fully routed initial board draft derived from the current transmitter
+schematic and the receiver v3 PCB. It is pending component/mechanical,
+manufacturing-process and hardware validation.
+
+DESIGN CHOICES
+The draft retains the receiver's 77 x 65 mm external dimensions and four layers.
+The former headphone connector and two output capacitors are removed. Their
+signal routes/vias are removed. The footprint notch is closed with a straight
+left board edge. Existing battery reservation and other shared placement stay.
+59 shared footprints retain their exact positions/rotations. The receiver
+source PCB SHA256 is 42aad0c8731b740cf5c5b9c4806aa7d82e01ce66ee78ccd184b97694545166b4.
+
+Sixteen new footprints implement the guitar input from the two-sheet schematic.
+J2 at (173,108) is a two-pin 2.54mm header to the provisional panel guitar jack.
+Pin1 is TIP and pin2 GND, marked on silkscreen. Jack mounting and strain relief
+are still to be selected. C32 uses the provisional 5mm-pitch film-capacitor land.
+The input circuit occupies the upper-right region, away from the antenna and
+charger. U5 OPA320 supply bypass C36 is immediately beside its supply pin.
+The buffer output is AC-coupled through C33 to codec IN1P.
+ADC_IN1P uses B.Cu between the buffer area and codec escape, with through vias.
+The short bottom trace from the input ESD ground via joins the existing ground
+plane below the established upper keepout boundary. General ground boundaries
+are preserved. No additional ground pour is extended into the upper keepout.
+New front-side power routing stays above the existing battery reservation.
+
+The original MCU audio-data route is reassigned to AUDIO_FROM_ADC, with its
+codec endpoint adapted to DOUT pin4. DIN pin5 and codec ADC inputs16/17/18 are
+unused according to the transmitter schematic. Receiver ground straps to ADC
+inputs15..18 are removed. Codec exposed-pad thermal vias and other ground
+connections remain; lower-right corner ground gets its own ordinary via.
+
+Board design rules/netclasses and the RF-feed custom rule are taken from the
+current receiver v3 project. This replaces the older board-rule snapshot in
+the transmitter schematic-only project. The source rules use 0.15mm default
+clearance, 0.20mm general tracks, a 0.15mm RF feed for the requested custom
+90um outer dielectric construction, and 0.20mm minimum through drills.
+All vias retain at least 0.15mm nominal annular ring. New ordinary vias are
+tented on both faces. The tight codec ADC escape uses a 0.50/0.20mm via.
+The geometry carries forward the receiver's custom stackup and filled/capped
+exposed-pad-hole process requirements. Supplier acceptance remains pending.
+
+VERIFICATION
+Native KiCad 10.0.7 DRC after refill/save has zero violations, zero unconnected
+items and zero schematic-parity issues. Current schematic ERC also has zero
+errors and warnings. Native reports are drc_final.json and erc_final.rpt.
+No DRC exclusions were added. Inherited source settings ignore missing-courtyard,
+track-centered-on-via, tuning geometry, footprint-filter and footprint-type
+checks. The remaining checks, including clearance/short/courtyard overlap,
+outline, connectivity, library mismatch and schematic parity, are enabled.
+
+verify_board.py independently checked 75 footprint references and 289 numbered
+pad nets against the exported transmitter netlist. It confirmed unchanged
+positions/rotations for 59 shared footprints, exact retained geometry for 526
+source tracks/vias, and unchanged outlines/layers for every zone/keepout.
+99 new tracks/vias implement the transmitter-specific changes.
+Saved-fill samples confirm the three C25 return vias and Y2 ground via retain
+bottom contact and inner-plane isolation. New lower-area GND vias contact both
+In1/B ground planes. New signal/power vias stay isolated from those planes.
+The high input-ESD GND via returns through its short B.Cu ground trace because
+the preserved upper keepout excludes plane fill at its location.
+The antenna radiator area retains its no-fill condition in In1/B.
+The final native 3D top render was visually inspected for placement and labels.
+Several inherited IC footprints have no configured 3D model, so their pads
+appear exposed in the preview. The preview is a layout aid.
+
+Reproduce native checks with the KiCad installation's kicad-cli.exe.
+  pcb drc --refill-zones --save-board --schematic-parity --severity-all
+      --format json -o drc_final.json Work/Guitar_Transmitter.kicad_pcb
+  sch erc --severity-all -o erc_final.rpt Work/Guitar_Transmitter.kicad_sch
+build_board.py rebuilds a workspace candidate and creates new UUIDs for new
+items. It does not install into Projects. verify_board.py checks that candidate.
+
+REMAINING ENGINEERING
+Exact new passive MPNs, film-capacitor body/lead tolerances, panel jack/header
+and mating connector, battery polarity and complete battery/enclosure fit
+remain open from the schematic draft. Component procurement review must
+precede manufacturing output release. The retained board dimensions are a
+draft assumption, and physical clearances need verification with actual parts.
+Confirm stackup/50-ohm-feed construction and the inherited 25 filled/capped
+exposed-pad-hole process with the supplier. Transmitter ground/copper coverage
+differs from the receiver and needs its own final fabrication review.
+RF matching/range, guitar input noise/clipping/protection, codec clocks,
+startup/mute behavior, power/runtime, radio throughput, sample drift and
+end-to-end latency require firmware and bench testing.
+Native DRC/ERC are geometry/connectivity checks and do not validate those
+performance targets. Manufacturing Gerbers, ordering and publication were
+outside this PCB-draft task.

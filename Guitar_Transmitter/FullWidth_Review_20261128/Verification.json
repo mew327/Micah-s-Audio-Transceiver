@@ -1,0 +1,100 @@
+{
+  "sha256": "59614879be9279ae00ac84d54f011dfb6915d78c116231acc4541cb3c9142542",
+  "dimensions_mm": [
+    77,
+    66
+  ],
+  "rectangle": [
+    [
+      100.0,
+      99.0
+    ],
+    [
+      177.0,
+      99.0
+    ],
+    [
+      177.0,
+      110.0705
+    ],
+    [
+      100.0,
+      110.0705
+    ]
+  ],
+  "pad_nets_unchanged": 289,
+  "moved_footprints": [],
+  "changed_or_added_tracks_vias": [],
+  "new_routing_is_45_degrees": true,
+  "minimum_via_annulus_mm": 0.15,
+  "fill_hits_inside_full_rectangle": {
+    "F.Cu": 0,
+    "In1.Cu": 0,
+    "In2.Cu": 0,
+    "B.Cu": 0
+  },
+  "special_returns": [
+    {
+      "xy": [
+        106.244,
+        117.712
+      ],
+      "contacts": {
+        "F.Cu": 24,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        118.312
+      ],
+      "contacts": {
+        "F.Cu": 23,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        117.112
+      ],
+      "contacts": {
+        "F.Cu": 23,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        109.35044,
+        110.4879
+      ],
+      "contacts": {
+        "F.Cu": 19,
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        102.032,
+        119.441
+      ],
+      "contacts": {
+        "F.Cu": 0,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    }
+  ],
+  "native_checks": "DRC0 / unconnected0 / parity0 / ERC0",
+  "transmitter_preserved_installed_revision_C": true
+}

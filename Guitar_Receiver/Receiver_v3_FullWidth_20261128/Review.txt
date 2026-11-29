@@ -1,0 +1,11 @@
+RECEIVER — FULL-WIDTH RECTANGULAR ANTENNA KEEP OUT — 2026-11-28
+PROTOTYPE FABRICATION QUOTE FILES; SUPPLIER PROCESS ACCEPTANCE PENDING
+PCB SHA256: 0b8ba35497bc5ea43d10242353767255431b1c20a931df30890e7310434823b4
+Board dimensions:77 x66mm, X100..177/Y99..165. Previous77x65mm enclosure assumptions are superseded.
+One rectangular reservation across all4 copper layers: X100..177/Y99..110.0705.
+Board and antenna top edge move up1mm; radiator shape/size preserved. Dedicated antenna feed and ground attachment are intentional exceptions. No other component, pad, track, via or zone fill is allowed within the reservation. Custom rules enforce this; native negative controls reject a capacitor, its pads, a via and unrelated tracks on each of4layers.
+Native refilled DRC0 violations/0 unconnected/0 schematic parity issues. ERC0 errors/warnings.
+Independent pad-net/size/drill checks, all unrelated courtyard/copper exclusion, sampled four-layer fill clearance, C25/Y2 bottom-only returns and antenna ground plane contact checks pass. New routing remains axial/45 degrees. Existing custom thin-prepreg stackup, RF feed width and25 filled/capped exposed-pad holes retained.
+Receiver: C5 moves0.3mm down, C7 rotates horizontally; local supply/ground/DREG/LRCK links and3 references adapt. No new vias. Headphone output widths and battery reservation unchanged. Rendered copper/mask/paste/profile outputs belowY120 are identical to the previous release. Earlier four-capacitor trial was discarded and never installed or exported.
+Transmitter: the concurrently installed revision C is retained byte-for-byte; this task independently rechecks and exports it. Its matching circuit and input-stage placements remain unchanged.
+Custom stackup/impedance, filled-hole and assembly process acceptance remain required during supplier order review. Clean checks do not validate antenna matching/range, codec/audio, power/charging, runtime, latency or physical fit. Battery polarity must be verified before power. No order, message, commit, push or hardware flash performed.

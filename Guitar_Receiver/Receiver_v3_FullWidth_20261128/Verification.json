@@ -1,0 +1,120 @@
+{
+  "sha256": "0b8ba35497bc5ea43d10242353767255431b1c20a931df30890e7310434823b4",
+  "dimensions_mm": [
+    77,
+    66
+  ],
+  "rectangle": [
+    [
+      100.0,
+      99.0
+    ],
+    [
+      177.0,
+      99.0
+    ],
+    [
+      177.0,
+      110.0705
+    ],
+    [
+      100.0,
+      110.0705
+    ]
+  ],
+  "pad_nets_unchanged": 260,
+  "moved_footprints": [
+    "C5",
+    "C7",
+    "AE1"
+  ],
+  "changed_or_added_tracks_vias": [
+    "d5341672-c819-40ee-8aad-818052a889a3",
+    "0251851b-f436-425e-b15d-a8a1da0e5019",
+    "3dd73c67-04ba-4593-b4ff-34d2cbb9cbb4",
+    "48753985-e324-4ec4-856a-fa106e030020",
+    "845a05f7-673b-484f-b26f-e52f63265132",
+    "bc157daf-0dcf-4c08-a805-80e0a502f3fe",
+    "db51904a-eece-49ab-9454-49630640abb5",
+    "373ad51a-29ef-44cc-bfc5-81058c88de8b",
+    "9e5cd48d-f731-4d12-92a7-046641fc8bce",
+    "01f2dc41-279b-4935-a02a-364dc0b5a6c1",
+    "2189c2b7-efbb-483d-8cb8-70da03d17b17",
+    "2fff025a-2087-499e-9893-6d27c0f5c23a",
+    "4095a452-8583-45ce-9992-ce40b1c94da8",
+    "f734fe56-8b8b-449b-b3de-3f10064fedfc",
+    "ebde3a5e-deff-4763-b86c-d352c55f2e72"
+  ],
+  "new_routing_is_45_degrees": true,
+  "minimum_via_annulus_mm": 0.15,
+  "fill_hits_inside_full_rectangle": {
+    "F.Cu": 0,
+    "In1.Cu": 0,
+    "In2.Cu": 0,
+    "B.Cu": 0
+  },
+  "special_returns": [
+    {
+      "xy": [
+        106.244,
+        117.712
+      ],
+      "contacts": {
+        "F.Cu": 24,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        118.312
+      ],
+      "contacts": {
+        "F.Cu": 23,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        117.112
+      ],
+      "contacts": {
+        "F.Cu": 23,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        109.35044,
+        110.4879
+      ],
+      "contacts": {
+        "F.Cu": 19,
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        102.032,
+        119.441
+      ],
+      "contacts": {
+        "F.Cu": 0,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    }
+  ],
+  "native_checks": "DRC0 / unconnected0 / parity0 / ERC0",
+  "transmitter_preserved_installed_revision_C": false
+}

@@ -1,0 +1,130 @@
+MICAH'S AUDIO TRANSCEIVER — TRANSMITTER REVISION D — PROTOTYPE
+2026-11-28
+
+STATUS: FILES PREPARED FOR FABRICATION QUOTE / ENGINEERING REVIEW.
+Production release is conditional on the fabricator accepting the custom
+construction, RF impedance and filled/capped-hole requirements below.
+No order has been submitted and no supplier acceptance is implied.
+
+BOARD
+Four layers: F.Cu / In1.Cu / In2.Cu / B.Cu, in that order.
+Finished outline: 77 x 66 mm, rectangular, without the receiver headphone notch.
+Use the supplied Edge.Cuts Gerber as the sole profile. Courtyards, fabrication
+body outlines and battery reservation graphics are not routing instructions.
+Single board outline, no V-scoring. Any production panel/rails must remain
+outside the board outline and preserve antenna clear space. Quote quantity
+separately; no quantity or purchase is authorized by this specification.
+
+Specify lead-free ENIG, green LPI solder mask and white silkscreen.
+Use IPC Class 2 workmanship and electrical net testing against the supplied
+IPC-D-356 netlist. Preserve intended same-net custom pads and duplicated
+USB-C ground contacts. Do not add balancing copper or identification marks
+in the antenna clearance across the full-width top reservation X100..177 / Y99..110.0705.
+
+MANDATORY CUSTOM STACKUP — NOT THE STANDARD 1.6 MM BUILD
+Nominal finished board thickness: 1.60 mm.
+Model, from top to bottom, in micrometres:
+mask10 / finished copper35 / pressed dielectric90 / copper35 /
+core1260 / copper35 / pressed dielectric90 / finished copper35 / mask10.
+The arithmetic model totals1600 um; the fabricator must confirm its finished
+thickness convention and achievable material/copper/mask tolerances.
+Pressed outer dielectric must stay below100 um; requested maximum95 um.
+Model outer Dk4.3 is a design assumption, not a supplier laminate certificate.
+Provide the actual pressed stackup/material/Dk and finished copper values.
+Do not treat1 oz finished outer copper as1 oz starting foil plus uncontrolled
+additional plating. Do not substitute the standard thicker outer prepreg.
+
+RF IMPEDANCE
+The F.Cu feed between C27's signal land and AE1 pad1 is0.15 mm wide.
+Target50 ohm single-ended, tolerance +/-10%, referenced to In1.Cu GND.
+The nominal uncoated isolated-microstrip estimate is50.10 ohm at h90 um,
+Cu35 um,Dk4.3. The fab must check actual mask, copper and nearby geometry.
+Provide the impedance calculation and coupon/test option with the quote.
+If achieving the requested construction/impedance requires different trace
+geometry, stop for design review. Do not silently edit feed width, ground
+boundary, antenna copper, special RF returns or matching-network lands.
+Impedance acceptance does not establish antenna matching or wireless range.
+
+DRILLING / ROUTING
+Use separate PTH and NPTH Excellon files. Files use millimetres and absolute
+origin, with negative drill Y corresponding to positive board-editor Y.
+All listed drill dimensions are intended finished dimensions; compensate
+drill tools for plating as appropriate. Preserve routed plated slots.
+J2 Samtec TSW-102-07-G-S: two round1.02 mm finished PTH holes at2.54 mm
+pitch, per Samtec recommended footprint. Request +/-0.05 mm finished-hole
+tolerance; confirm fit with0.64 mm square posts. C32 WIMA film capacitor:
+5 mm lead pitch,0.50 mm nominal leads in0.80 mm finished PTH holes. C32
+body is7.2 x2.5 x6.5 mm nominal. Retain catalogue mounting orientation.
+J4's four shell slots remain0.6 x1.4/1.7 mm PTH, per the supplied drill data.
+Minimum ordinary via annular ring is0.15 mm; smallest finished via drill0.20 mm.
+
+EXPOSED-PAD VIA PROCESS — REQUIRED, NOT ORDINARY TENTING
+Resin fill, copper cap and planarize25 holes, each finished0.20 mm:
+16 under U1,5 under U2 and4 under U4. Coordinates: Filled_Capped_Holes.csv.
+Reconcile CSV positive Y with drill negative Y before processing.
+Do not substitute open or merely tented holes beneath exposed-pad paste.
+Other through vias are ordinary tented vias on both faces. The three C25
+special-return vias are0.55/0.25 mm and retain bottom-layer-only plane contact.
+Do not connect these special returns to the inner ground layers.
+
+CUSTOM LANDS / MASK / STENCIL
+Use supplied copper and mask data. J4's two shared physical ground lands
+are intentionally0.60 x1.08 mm, trimmed70 um bodyward from the catalogue
+land pattern; peg/slot positions and rear fillet edge are retained. This
+clears the0.25 mm hole-clearance rule. Review the custom land with assembly.
+Do not replace J2/J4/AE1 or U2/U4 footprints with automatic library defaults.
+Review mask registration/webs around fine-pitch MCU/codec and all thermal pads;
+return proposed CAM changes for review rather than automatically merging
+openings or exposing ordinary tented vias.
+
+Paste files already omit C27/C28 deposits. Their copper/mask tuning lands
+remain, but these components are DNP in the BOM/CPL. AE1 is printed copper.
+Reference stencil thickness0.125 mm: U2 has four0.94 mm EP openings (~80%
+coverage); U4 has two1.13 x0.89 mm openings (~84%). U1 has segmented paste.
+Assembler must approve final stencil/reflow process for its actual materials.
+
+ASSEMBLY / PHYSICAL CHECKS
+BOM:72 fitted PCB components,48 unique MPNs. C1 uses TDK delivered ordering code
+C1608X7R1C105KT000N; its engineering/specification alias is
+C1608X7R1C105K080AC, as mapped in TDK's ordering-code notice. Confirm the
+exact delivered part rather than substituting another1 uF capacitor blindly.
+No substitutions without review. Placement.csv is native KiCad mm, top side,
+absolute X positive/Y negative. Map rotations/polarity to the assembler's
+component library; do not assume all vendor rotation-zero conventions agree.
+J2 pin1 = guitar TIP; pin2 = signal GND/sleeve. Mating cable is unpolarized;
+mark both ends and verify continuity before connecting. C32 and all fitted
+board capacitors are nonpolar. D3 BAV199 pin1=GND, pin2=3V3, pin3=input.
+U5 pin1=OUT,2=GND,3=+IN,4=-IN,5=3V3. Check LED cathode,
+IC pin1, oscillator orientation and battery connector polarity before power.
+
+User confirmed the actual battery plug polarity and fit have NOT been checked.
+The selected pack is Adafruit258, nominal62 x34 x5 mm, protected1200 mAh.
+The current reservation X113.723..175.723/Y120.38..154.38 has no dimensional
+tolerance or cable/retention margin. Printed enclosure follows PCB dimensions.
+Verify pack, cable, connector and retention clearances with physical parts
+before accepting mechanical fit; do not squeeze, bend or clamp the pouch.
+
+RF/audio/charging/runtime/latency tests follow first prototype assembly. These
+files and clean DRC/ERC are not hardware-function or production qualification.
+No firmware, programming device, enclosure, cable, or panel guitar jack are included
+in the PCB fabrication scope.
+
+TRANSMITTER-SPECIFIC ASSEMBLY
+C32 and J2 require through-hole soldering; keep flux/cleaning residue away
+from the high-impedance input. C27/C28 are DNP tuning sites; AE1 is copper.
+Do not stuff matching sites or substitute diode packages without review.
+Panel jack Switchcraft11 and Harwin cable parts are in Offboard_Accessories.csv,
+excluded from PCB purchasing counts and placement. Their enclosure position
+and cable length are intentionally unset pending actual mechanical checks.
+Allow for C32's6.5 mm nominal height above its seating plane and the J2
+header/mated cable housing: reserve at least16.54 mm above PCB conservatively
+(2.54 mm header body +14 mm housing), plus wire bend/strain relief. Confirm
+actual mated height before committing an enclosure; this is not a fit approval.
+The panel jack accepts maximum3.9624 mm panel thickness; check its full body,
+solder-lug, plug and wiring envelopes with actual parts. Keep metal, battery,
+wires and enclosure hardware away from the antenna reservation.
+
+Remaining gates: actual battery plug polarity and complete enclosure/connector
+fit; supplier written acceptance of the stackup/impedance, filled/capped holes,
+mask/stencil and custom USB lands. This package is ready for quote/DFM review,
+not an unconditional authorization to order. No supplier inquiry has been sent.

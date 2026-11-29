@@ -1,0 +1,22 @@
+{
+  "fp-lib-table": "f24cf2c1af0c1d0929874ec23521f9bf1fa31d98a90ab7c42a43b6f6eafe2564",
+  "Guitar_Input.kicad_sch": "59dad13089e68f86c89cc507cbf8ec88198a950baa42988d20ecb945fa7319de",
+  "Guitar_Transmitter.kicad_dru": "cd4478ec2fc47bf16ec29961b92919b97a99907d9f85f2317ebb872828d5a12d",
+  "Guitar_Transmitter.kicad_pcb": "0c9419472addb32749d7c9c0b3946b53fccd760ff14f9b0cfbede246f5c88522",
+  "Guitar_Transmitter.kicad_pro": "aa6ce16abe02ad8f8c26329a953a85f1d210f756764762fdc49428497b97649c",
+  "Guitar_Transmitter.kicad_sch": "4209d54674f1d477115779738800147472e3d4e01038cbff460c05829fe805a2",
+  "sym-lib-table": "a26b652020c8013bef19adbed41562800ad2be199fc8259766f96806ffdd92e3",
+  "Transmitter.kicad_sym": "304624d71fa87665fa20e641132e527096c50c50eb11022303d272afc31135b2",
+  "Audio_Transceiver.pretty\\IFA_SWRU120D_Copper_Draft.kicad_mod": "8469f8efd60eb0a3a976500f47cd97fb0760b637427ea566ac3bdef0b821d542",
+  "Audio_Transceiver.pretty\\IFA_SWRU120D_Draft.kicad_mod": "9ff4c27375833f05518fbb2890b0a82396002e450c60e8ef79048c7144fc7603",
+  "Audio_Transceiver.pretty\\IFA_SWRU120D_Reference_mm.kicad_mod": "844233949e8bc34fc349d66f25ebc2090972c210bb8bc2a39cbd57d158a97d81",
+  "Audio_Transceiver.pretty\\L_Coilcraft_LPS3015_3.0x3.0mm.kicad_mod": "e81cd688693531fe3f5561f7aff326095e0fff9f71a321c4b66a1f15a66f3e69",
+  "Audio_Transceiver_TI_Candidates.pretty\\TAC5112_RGE0024R_TI_Example_Candidate.kicad_mod": "729afd2643aca51d4a9e4b1c0fe99dd24413c81302ca4145be547fe019dc02b4",
+  "Audio_Transceiver_TI_Candidates.pretty\\TPS63031_DSK0010A_TI_Example_Candidate.kicad_mod": "4f16c1598d3b68b2abce08fedd0a6334ae2d47f9dc220d3b3a54469a8f54ecea",
+  "Receiver_v3.pretty\\C_0201_0603Metric_DNP_NoPaste.kicad_mod": "ce1b22ba20f81a4b73e7672ff6380daf5fbb637e7400433114a948ea3d955662",
+  "Receiver_v3.pretty\\IFA_SWRU120D_GroundedRoot_Prototype.kicad_mod": "39936bde0436972094f6de093a51ddf8f23b10b5620a9a5e2822c7cf200367ce",
+  "Receiver_v3.pretty\\SJ1_3523N_LeftEdge_Notch.kicad_mod": "eae0ca3f11cf6cdb9db87eab10db894e9c39990afedc77f925ae4f11428d5869",
+  "Receiver_v3.pretty\\SJ1_3523N_LeftEdge_Notch_Slots_0p8.kicad_mod": "ab7aa9cdedbbcfea31a936eff463f8fc0efd60d97af6cfa4f64d9ab940fee5b6",
+  "Receiver_v3.pretty\\USB4105_GF_A_BodywardLandTrim_70um.kicad_mod": "8705ef6fcf62544e162024114e9c8c032d72e7d4ac82b195e34260480200211d",
+  "Transmitter_Fab.pretty\\TSW_102_07_G_S_P2p54_Drill1p02.kicad_mod": "c8c3944dda8c2de084f7fa5345ecdfc0dab078c01b32cc926fbe94754035283c"
+}

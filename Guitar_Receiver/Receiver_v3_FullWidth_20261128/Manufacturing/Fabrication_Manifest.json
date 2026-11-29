@@ -1,0 +1,27 @@
+{
+  "status": "PROTOTYPE FABRICATION QUOTE FILES; SUPPLIER PROCESS ACCEPTANCE PENDING",
+  "pcb_sha256": "0b8ba35497bc5ea43d10242353767255431b1c20a931df30890e7310434823b4",
+  "files": {
+    "Drill_Report.txt": "4a8f48c04ed06f03b284f4666a288339dea51b812851e4e6cc6bc60b006223d0",
+    "Drills/Guitar_Receiver_v3-NPTH-drl_map.pdf": "6827a3216ff95fb615269c4b1014ff36f5cb38d6d81c580512e1382bc8a0b558",
+    "Drills/Guitar_Receiver_v3-NPTH.drl": "d611b33b9489c3c93d7d89375d9d555e3d12052d38968bf5c8e051da93c06d5e",
+    "Drills/Guitar_Receiver_v3-PTH-drl_map.pdf": "08f8f9098cfb524bf27ab098b2fdaba1ecb7d9d992eb5788be35b45fda447c01",
+    "Drills/Guitar_Receiver_v3-PTH.drl": "a739a6f1e38dc62b79c4a1cfd69cca1f4beb0c8af63283b9fe0ad54b941b29b7",
+    "Filled_Capped_Holes.csv": "945556136f70f1fe7f9202481590cec8bec10e2ce7bb22f949d6e8ca16109811",
+    "Gerbers/Guitar_Receiver_v3-B_Cu.gbl": "3ba340763205195b76fb1f4e87be8b86f5b278717fb5c6c0c7135a258113048b",
+    "Gerbers/Guitar_Receiver_v3-B_Mask.gbs": "ae2fc5166e08551745b5b9516b07677576cc19643d0efb61a5b810c8f0806fe4",
+    "Gerbers/Guitar_Receiver_v3-B_Paste.gbp": "254314c686d1a9c24c481ae39edb6b156a949722308b03afebaca9ae0d2ac767",
+    "Gerbers/Guitar_Receiver_v3-B_Silkscreen.gbo": "61b1e79d4f488cad5776b00d5a2015dea148126ce720d71a716eeb1e5c0158a3",
+    "Gerbers/Guitar_Receiver_v3-Edge_Cuts.gm1": "5c13edfeb6e44d42d59a9702d1ca953afe1b7f00c2dd836ccb43c14ce398489a",
+    "Gerbers/Guitar_Receiver_v3-F_Cu.gtl": "16f9a1dc68a873f0713041bedb7b737e1c15d1eb9febcae43b037500c5aa2ad8",
+    "Gerbers/Guitar_Receiver_v3-F_Mask.gts": "a95ff9b6e9e0a3dd91c3618108902517fc7330292e5f5f689adca4957f55f726",
+    "Gerbers/Guitar_Receiver_v3-F_Paste.gtp": "20130ae0b102508f624529f6ed3cc99397aae16946ac0c45f462c0ebff24b534",
+    "Gerbers/Guitar_Receiver_v3-F_Silkscreen.gto": "7b5257a7538f79a1f25498b49fff3c344dd225bc79fb5d3bd4177c484c43dac0",
+    "Gerbers/Guitar_Receiver_v3-In1_Cu.g1": "9f920fe882ab245f989339bfa3dc00ddf532ff2ddb65b7e9bb23381280601bbe",
+    "Gerbers/Guitar_Receiver_v3-In2_Cu.g2": "0e23068cbac423522a0c156ac3e1020e9e3b0c0128ca892743a47350e2b0cb7c",
+    "Gerbers/Guitar_Receiver_v3-job.gbrjob": "e05c16d53ec396e93cdd4b17bdec453f1edc1d8b6a59306d96a72bafab5df678",
+    "Guitar_Receiver_v3.ipc": "bd6576be97f01d734acef33cc1d5ad8dc6aec8d7effd2a57aab48880e7602828",
+    "PCBWay_Order_Specification.txt": "b6754a520643e1117b4d6c957cd988c40dac1269f15b63c4aabfcff637093f9b",
+    "Requested_Stackup.csv": "8d5500b6f0d0607313b9da2de765755a7364d41331be4207a0f7a9dd70501ec4"
+  }
+}

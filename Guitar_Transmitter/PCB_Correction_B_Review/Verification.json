@@ -1,0 +1,340 @@
+{
+  "board_sha256": "f17090958207979dfc33cb6f4640e0182dbb021f35ee185788624d3f2139c49d",
+  "receiver_source_sha256": "42aad0c8731b740cf5c5b9c4806aa7d82e01ce66ee78ccd184b97694545166b4",
+  "footprint_count": 75,
+  "pad_net_checks": 289,
+  "shared_footprints_unchanged_position_rotation": 57,
+  "retained_track_via_geometry_checks": 520,
+  "new_track_via_count": 116,
+  "original_zone_boundaries_preserved": true,
+  "new_antenna_guard_enforces_components_pads_tracks_vias": true,
+  "antenna_courtyard_top_mm": {
+    "R15": 115.475,
+    "C32": 111.955,
+    "R16": 114.975,
+    "D2": 118.005,
+    "U5": 111.255,
+    "C34": 114.975,
+    "C36": 113.175,
+    "C7": 110.675,
+    "R13": 112.725,
+    "R12": 117.475,
+    "C5": 110.255,
+    "R17": 114.975,
+    "C33": 115.725,
+    "J2": 111.185,
+    "C35": 114.975,
+    "R14": 110.725,
+    "C37": 110.975,
+    "D3": 114.755
+  },
+  "special_C25_Y2_returns": [
+    {
+      "xy": [
+        106.244,
+        117.712
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        118.312
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        117.112
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        102.032,
+        119.441
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    }
+  ],
+  "new_vias": [
+    {
+      "net": "+3V3",
+      "xy": [
+        154.8,
+        118.2
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "+3V3",
+      "xy": [
+        138.5,
+        117.8
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "+3V3",
+      "xy": [
+        143.5,
+        114.3
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "+3V3",
+      "xy": [
+        149.9,
+        114.7
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        154.8,
+        115.55
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        142.2,
+        111.725
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        137.55,
+        118.25
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        168.0,
+        114.4
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        154.1,
+        113.0
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        166.2,
+        115.725
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        173.7,
+        118.175
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        171.55,
+        117.8
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        147.425,
+        112.8
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        162.0,
+        114.4
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "/Guitar input/BUF_IN",
+      "xy": [
+        158.6,
+        114.6
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "/Guitar input/BUF_IN",
+      "xy": [
+        155.0,
+        114.2
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "/Guitar input/VBIAS",
+      "xy": [
+        157.325,
+        112.5
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "/Guitar input/VBIAS",
+      "xy": [
+        160.8,
+        114.9
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "ADC_IN1P",
+      "xy": [
+        145.0,
+        117.0
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "ADC_IN1P",
+      "xy": [
+        135.0,
+        118.275
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    }
+  ],
+  "native_drc": "0 violations / 0 unconnected / 0 schematic parity issues"
+}

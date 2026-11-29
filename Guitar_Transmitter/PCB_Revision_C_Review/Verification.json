@@ -1,0 +1,98 @@
+{
+  "board_sha256": "59614879be9279ae00ac84d54f011dfb6915d78c116231acc4541cb3c9142542",
+  "board_dimensions_mm": [
+    77,
+    66
+  ],
+  "rectangle_corners_mm": [
+    [
+      100.0,
+      99.0
+    ],
+    [
+      177.0,
+      99.0
+    ],
+    [
+      177.0,
+      110.0705
+    ],
+    [
+      100.0,
+      110.0705
+    ]
+  ],
+  "unchanged_compact_circuit_placements": 74,
+  "pad_net_checks": 289,
+  "all_unrelated_courtyards_pads_tracks_vias_below_rectangle": true,
+  "intended_antenna_root_track_exceptions": 2,
+  "sampled_ground_fill_hits_inside_reservation": {
+    "F.Cu": 0,
+    "In1.Cu": 0,
+    "In2.Cu": 0,
+    "B.Cu": 0
+  },
+  "ground_returns": [
+    {
+      "xy": [
+        106.244,
+        117.712
+      ],
+      "contacts": {
+        "F.Cu": 24,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        118.312
+      ],
+      "contacts": {
+        "F.Cu": 23,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        117.112
+      ],
+      "contacts": {
+        "F.Cu": 23,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        109.35044,
+        110.4879
+      ],
+      "contacts": {
+        "F.Cu": 19,
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        102.032,
+        119.441
+      ],
+      "contacts": {
+        "F.Cu": 0,
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    }
+  ],
+  "native_drc": "0 violations / 0 unconnected / 0 parity"
+}

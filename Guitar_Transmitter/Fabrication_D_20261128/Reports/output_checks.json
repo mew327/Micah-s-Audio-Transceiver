@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "finished_header_holes": "2x1.02mm at2.54mm pitch",
+  "film_holes": "2x0.80mm at5mm pitch",
+  "all25_filled_capped_coordinates_present_in_PTH": true,
+  "BOM_fitted_quantity": 72,
+  "unique_MPNs": 48,
+  "gerber_job_present": true,
+  "rendered_visual_review": [
+    "8copper/mask/paste/profile layers",
+    "input detail",
+    "2schematic pages",
+    "2assembly drawing pages"
+  ],
+  "schematic_circuit_revision": "Draft A; purchasing/PCB package revision D",
+  "physical_battery_polarity_and_enclosure_fit": "NOT CHECKED by user",
+  "supplier_acceptance": "PENDING; no inquiry sent"
+}

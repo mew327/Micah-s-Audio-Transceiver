@@ -1,0 +1,34 @@
+[
+  {
+    "Item": "Guitar panel jack",
+    "Qty": 1,
+    "MPN": "11",
+    "Manufacturer": "Switchcraft",
+    "Source": "https://www.switchcraft.com/1-4-mono-2-conductor-jack-w-nut-and-washer-open-circuit/11/",
+    "Notes": "6.35mm TS,2conductors,solder lugs,panel mount,nut/washer included. Maximum panel thickness0.156in=3.9624mm. Mount outside the antenna reservation. Final panel location/body/plug sweep must be physically checked."
+  },
+  {
+    "Item": "J2 cable housing",
+    "Qty": 1,
+    "MPN": "M20-1060200",
+    "Manufacturer": "Harwin",
+    "Source": "https://www.harwin.com/products/M20-1060200",
+    "Notes": "2position single-row2.54mm;mates0.64mm square pins.5.28x2.50x14mm housing, unpolarized. Mark TIP/GND and maintain orientation. Housing height/wire bend affects enclosure."
+  },
+  {
+    "Item": "J2 crimp contacts",
+    "Qty": 2,
+    "MPN": "M20-1180046",
+    "Manufacturer": "Harwin",
+    "Source": "https://www.harwin.com/products/M20-1180046",
+    "Notes": "Loose tin female contacts,22-30AWG;fits M20-106 housing. Use specified contact crimp tooling/qualified cable assembly."
+  },
+  {
+    "Item": "Battery",
+    "Qty": 1,
+    "MPN": "258",
+    "Manufacturer": "Adafruit",
+    "Source": "https://www.adafruit.com/product/258",
+    "Notes": "Existing protected1S LiPo1200mAh;nominal62x34x5mm. User confirms physical polarity/fit NOT checked. Not included in PCB BOM/CPL."
+  }
+]

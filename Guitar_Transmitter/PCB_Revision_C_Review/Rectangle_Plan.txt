@@ -1,0 +1,25 @@
+Full-width rectangular antenna keepout revision C, 2026-11-28
+
+User requests a uniform rectangle along the entire top edge, compact circuitry,
+and authorizes slight board growth if needed. Installed revision B is the base.
+Receiver source actually contains stepped/slightly sloped antenna keepouts.
+The transmitter will use a single all-copper-layer rectangular reservation.
+
+Extend the top board edge fromY100 toY99, retaining X100..177 and bottomY165.
+Result77x66mm. Translate AE1 up1mm so its top-edge relationship is retained.
+The full-width reserved rectangle is X100..177,Y99..110.0705, using the moved
+feed-root baseline as its lower edge. Retain compact revision B circuitry.
+Extend the dedicated antenna feed by1mm. Move its GND via fromY111.2879
+toY110.4879, leaving the via outside the rectangle, and connect the moved
+antenna ground pad with a0.90mm front trace. Shift the dedicated F.Cu shorting
+tab zone up1mm; refill against the uniform boundary and verify connection.
+These RF feed/root changes require later matching/range measurements.
+
+Replace the two stepped antenna pour keepouts and right-side guard with one
+rectangular fill keepout on all four copper layers. A named custom rule will
+reject unrelated footprints/pads/tracks/vias there. AE1 and its two explicitly
+grouped dedicated feed/root tracks are the intended antenna conductors.
+Validate native DRC/parity/ERC, all pad nets, special C25/Y2 returns, actual
+RF-ground plane contact, rectangle coordinates and all unrelated courtyards
+and copper. Negative-control a moved header/copper inside the rectangle.
+Render a plan view including the keepout boundary, then install with backup.

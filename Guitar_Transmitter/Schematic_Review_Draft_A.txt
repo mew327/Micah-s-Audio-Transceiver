@@ -1,0 +1,106 @@
+Guitar transmitter schematic, Draft A
+2026-11-28
+
+DELIVERABLE
+Guitar_Transmitter.kicad_pro opens the two-sheet design.
+Guitar_Transmitter.kicad_sch contains MCU, codec, RF, clocks, SWD,
+USB charging, 1S battery connection, regulator and power controls.
+Guitar_Input.kicad_sch contains the complete proposed guitar input circuit.
+Transmitter.kicad_sym and the included local footprint libraries are dependencies.
+Transmitter_Schematic.pdf is the two-page native KiCad export.
+
+DESIGN BASIS AND CHOICES
+Shared circuits derive from the saved receiver v3 schematic on 2026-11-28.
+The transmitter removes the receiver headphone jack and 220 uF capacitors.
+Codec DOUT pin 4 now feeds MCU P1.05/package pin 6 as I2S SDIN.
+Codec DIN is unused. MCU P1.03/P1.04 retain BCLK/FSYNC inputs and
+P1.06/P1.07 retain codec SCL/SDA. Codec ADDR remains grounded.
+The 12.288 MHz oscillator, codec PLL, 44.1 kHz FSYNC and 32-bit frame
+clock plan are retained as a configuration requirement.
+Firmware must configure ADC1 single-ended IN1P mux mode, 40k impedance,
+AC coupling, 16-bit standard I2S and an explicit ADC slot mapping.
+ADC2, DAC, output drivers and MICBIAS must remain disabled.
+Only the ADC1 sample is transmitted from the selected slot.
+
+OPA320AIDBVR is the proposed unity buffer, operating from +3V3.
+Its DBV/SOT-23-5 pins are OUT1, GND2, +IN3, -IN4, V+5.
+R16/R17 generate 1.65 V from equal 47k resistors, bypassed by C34/C35.
+C32 is a 100 nF film coupling capacitor with a provisional 5 mm-pitch
+7.2 x 2.5 mm body footprint. Exact film-capacitor MPN is still to be selected
+against that body size, tolerance and available assembly process.
+R12 provides a 10M jack-side bleed. R14 biases U5 through 1.1M.
+Nominal midband input resistance is approximately 995k including R13.
+At DC the jack sees 10M through R12 because C32 blocks the buffer bias.
+C32 nominal high-pass corner is approximately 1.44 Hz with a low-impedance source.
+R13 4.7k limits input current. D2 PESD5V0U1BA provides bidirectional jack ESD
+protection. D3 BAV199 clamps the biased input toward GND and +3V3.
+D3 pin1 anode goes to GND, pin2 cathode to +3V3, pin3 junction to input.
+R15 100R isolates the buffer output. C33 1 uF AC-couples to codec IN1P.
+Its nominal high-pass corner is 3.97 Hz into the 40k codec setting.
+Codec IN1M is unused in this mux mode. ADC2 inputs are unused.
+
+For this first draft J2 is a two-pin 2.54 mm header for a wired panel
+6.35 mm TS jack. Pin1 is tip, pin2 sleeve. Switchcraft 11 is proposed.
+The exact jack, mounting, strain relief and mating header must be selected
+before layout. A PCB-mounted jack would require a different footprint and
+mechanical review. The wired panel-jack decision is provisional.
+
+Receiver charging circuitry is carried over as the initial transmitter choice.
+It uses MCP73831 at approximately 100mA, and USB presence disables the regulator.
+The transmitter battery capacity, battery polarity, four-hour current budget,
+charger thermal behavior and actual pack/mounting remain unverified.
+Retain protected-cell requirements and the established battery checks.
+
+REVIEW AND VALIDATION
+Native KiCad 10.0.7 CLI loaded and exported both sheets successfully.
+Native ERC with --severity-all found zero violations, zero errors/warnings.
+Inherited ERC exclusions were cleared. The project retains receiver ERC
+severity settings. Informational/global-label-singleton, four-way-junction,
+SPICE and footprint-filter checks remain ignored in that configuration.
+Library resolution, symbol mismatch, footprint availability and unconnected
+pin checks remain enabled. No violation was excluded to obtain this result.
+CLI printed a denied HKCU preference-key message in the sandbox, while ERC,
+netlist and PDF export completed and produced readable outputs.
+
+verify_netlist.py checks 14 connection groups, 12 unused codec pins and all
+77 retained connectivity groups against a fresh native receiver netlist.
+This includes preserving the receiver MCU supply/RF, clock, SWD, codec
+power/ground, charging and regulator circuits after the transmitter changes.
+Both native PDF pages were rendered with Poppler and visually inspected.
+Primary pin maps and ADC mux input topology were checked against TI/Nexperia.
+
+Reproduce from the workspace with KiCad's installed bin directory executable.
+  kicad-cli.exe sch erc --severity-all -o erc.rpt Guitar_Transmitter.kicad_sch
+  kicad-cli.exe sch export netlist -o transmitter.net Guitar_Transmitter.kicad_sch
+  kicad-cli.exe sch export pdf -o Transmitter_Schematic.pdf Guitar_Transmitter.kicad_sch
+The workspace build_schematic.py reconstructs the candidate from the source
+receiver. It does not install into Projects. Rerunning it creates new UUIDs.
+verify_netlist.py uses receiver_source.net and transmitter.net beside itself.
+
+REMAINING ENGINEERING
+This is a complete initial schematic draft. ERC and netlist verification
+establish connectivity and tool readability. Hardware performance is pending.
+Measure peak guitar level before fixing gain/headroom. ADC nominal 1 Vrms
+single-ended full scale is approximately 1.414 V peak. Strong signals can clip.
+Input noise, frequency response, startup settling, hot-plug clicks, protection
+and power-off input behavior need bench evaluation. Exact new passive MPNs,
+capacitor bias/temperature/tolerance and footprint/package review remain.
+The op amp typically adds about 1.45mA to the transmitter current budget.
+The input bias network adds about 35uA before signal-dependent current.
+Runtime needs the full MCU/radio/codec operating current and actual battery.
+Clock setup, ADC filtering/group delay, drift correction, radio throughput,
+latency, range and two-hour audio reliability require firmware/hardware tests.
+RF component values reuse the selected schematic, while transmitter RF layout,
+antenna ground geometry, matching and enclosure effects need a new PCB review.
+No transmitter PCB routing or manufacturing outputs are part of this draft.
+
+PRIMARY REFERENCES
+https://www.ti.com/lit/gpn/opa320
+https://www.ti.com/lit/ds/symlink/tac5112.pdf
+TAC5112 figure 7-19, single-ended INxP mux AC-coupled input.
+https://www.ti.com/lit/an/slaaeg6a/slaaeg6a.pdf
+https://assets.nexperia.com/documents/data-sheet/BAV199.pdf
+https://assets.nexperia.com/documents/data-sheet/PESD5V0U1BA_BB_BL.pdf
+https://docs.nordicsemi.com/r/bundle/ps_nrf54l15/page/i2s.html-concept_uyv_try_vr
+Nordic MCP search was scoped to the trusted documentation source group.
+Local receiver v3 and Clock_Plan_Review.md supplied shared-circuit evidence.

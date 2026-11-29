@@ -1,0 +1,27 @@
+{
+  "status": "ENGINEERING REVIEW ONLY; PROCUREMENT AND FINAL FABRICATION REVIEW PENDING",
+  "pcb_sha256": "59614879be9279ae00ac84d54f011dfb6915d78c116231acc4541cb3c9142542",
+  "files": {
+    "Drill_Report.txt": "72a630038a5ef10f513ec8d71629ce254f730ded14ecffe31b4e7119dc861e48",
+    "Drills/Guitar_Transmitter-NPTH-drl_map.pdf": "22e263c2f0ed0aa214b99c7976afb66328dda8705b3bb49ca85e226d16be5c55",
+    "Drills/Guitar_Transmitter-NPTH.drl": "2c50445b8fe245b823b6d994f9d0f1a8745a49fb5cb9869a473b4597b08d38b2",
+    "Drills/Guitar_Transmitter-PTH-drl_map.pdf": "6f2346b99893f3060adf77cb668c7ebe1770713b83fb8f3b0261cec4bd95f6d5",
+    "Drills/Guitar_Transmitter-PTH.drl": "56f8bc553e149f5d22138c383c6d78648fd8262272ec863cf6f67c3f3c9f3e0c",
+    "Filled_Capped_Holes.csv": "945556136f70f1fe7f9202481590cec8bec10e2ce7bb22f949d6e8ca16109811",
+    "Gerbers/Guitar_Transmitter-B_Cu.gbl": "93eb30996f360abc204bafe46285c5c863abf69fa2e77fa424a3b294e5e4b8e8",
+    "Gerbers/Guitar_Transmitter-B_Mask.gbs": "a1996f7baa527236f6569755408d0980f47b3601ddd2c31ed4a8426dc01022ba",
+    "Gerbers/Guitar_Transmitter-B_Paste.gbp": "755c7a58ee2b9e0bc318d2467ee25f208c4a671d07e7b7d77901ec103744676d",
+    "Gerbers/Guitar_Transmitter-B_Silkscreen.gbo": "47fbcf0ca078187bd73977843255cc7cd9e0d16d0ed1f1ff77fdddbda3d6150b",
+    "Gerbers/Guitar_Transmitter-Edge_Cuts.gm1": "f604e7e36d5bac74e6e38127bf38c13e174cdcc9a9d0d0553e7ad40ec1e55923",
+    "Gerbers/Guitar_Transmitter-F_Cu.gtl": "a6f14f0e016ab37d109fe3b3057c9016ba1a2a91e6849e4a14b6883c59a50b68",
+    "Gerbers/Guitar_Transmitter-F_Mask.gts": "f168ffb2a56ed1fa43f333602b8167901bef1142004b804b929ddd2153cdb1ef",
+    "Gerbers/Guitar_Transmitter-F_Paste.gtp": "596bb123583a14ed468545dca227d2d4af9928bbc7cc4df114f85cb98fee371a",
+    "Gerbers/Guitar_Transmitter-F_Silkscreen.gto": "3b5010ee444e0e497276a76e59d759ab771922f62e017f74155eff2fbddbf045",
+    "Gerbers/Guitar_Transmitter-In1_Cu.g1": "6f9d72c6c4643d482972110361e15fe85d5e6c8b22adbd98df87f291f438c9a3",
+    "Gerbers/Guitar_Transmitter-In2_Cu.g2": "79abce43f5d097118c12951baa57f7903976d6a6bcf554b47aa0a1595ead21ff",
+    "Gerbers/Guitar_Transmitter-job.gbrjob": "92e84eeb8c36f03d3cfdc87cf4471dead5e32d70bd827979bc3545449ff69b3a",
+    "Guitar_Transmitter.ipc": "29dd551556cf54699ad1fde579990b77c9ddc5ca57df828b5294b04a3374faae",
+    "PCBWay_Order_Specification.txt": "7d928348521d3c7736debc3180c6ade704ab43a2a427d821378e619d86ea1d82",
+    "Requested_Stackup.csv": "8d5500b6f0d0607313b9da2de765755a7364d41331be4207a0f7a9dd70501ec4"
+  }
+}

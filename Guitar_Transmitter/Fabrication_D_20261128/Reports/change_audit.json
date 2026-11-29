@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "unchanged_placements": 74,
+  "R12_position_mm": [
+    175.6,
+    118.6
+  ],
+  "R12_ground_via_mm": [
+    173.2,
+    117.775
+  ],
+  "J2_finished_holes_mm": 1.02,
+  "changed_local_tracks_or_vias": 5,
+  "added_local_track": 1,
+  "other_tracks_vias_geometry_unchanged": 631,
+  "schematic_wiring_and_cached_symbols_unchanged": true,
+  "antenna_Rf_zone_boundaries_profile_and_rules_unchanged": true,
+  "fitted_components": 72,
+  "unique_fitted_MPNs": 48,
+  "board_sha256": "0c9419472addb32749d7c9c0b3946b53fccd760ff14f9b0cfbede246f5c88522"
+}

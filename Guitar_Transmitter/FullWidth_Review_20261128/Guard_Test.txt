@@ -1,0 +1,1 @@
+PASS: native rules rejected C4 footprint and pads, an unrelated via, and unrelated tracks on each of four copper layers. Disposable negative-control board is not a release source.

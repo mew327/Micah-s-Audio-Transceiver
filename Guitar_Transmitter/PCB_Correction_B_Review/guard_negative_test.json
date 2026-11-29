@@ -1,0 +1,130 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T18:45:06",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "Guard_Negative_Test.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/Guitar input/GUITAR_TIP] on F.Cu, length 5.0205 mm",
+                    "pos": {
+                        "x": 169.45,
+                        "y": 116.55
+                    },
+                    "uuid": "fc2f7442-ff24-41c5-8834-7f7f4f332cca"
+                },
+                {
+                    "description": "PTH pad 1 [/Guitar input/GUITAR_TIP] of J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 108.0
+                    },
+                    "uuid": "1de2e0e4-486f-4453-a718-6bacf75205e4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (keepout area 'Antenna right-side component and copper exclusion')",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/Guitar input/GUITAR_TIP] of J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 108.0
+                    },
+                    "uuid": "1de2e0e4-486f-4453-a718-6bacf75205e4"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area 'Antenna right-side component and copper exclusion')",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 110.54
+                    },
+                    "uuid": "5f9ef0c1-0e88-4ff7-9692-1a8b07a9149b"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (keepout area 'Antenna right-side component and copper exclusion')",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 108.0
+                    },
+                    "uuid": "cc53208b-2142-430f-a184-83627d4a345e"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 1",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "600c8e39-393f-48e3-882c-eed479bebff5"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 110.54
+                    },
+                    "uuid": "5f9ef0c1-0e88-4ff7-9692-1a8b07a9149b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        }
+    ]
+}

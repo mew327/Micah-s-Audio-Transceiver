@@ -1,0 +1,5 @@
+﻿Item,Qty,MPN,Manufacturer,Source,Notes
+Guitar panel jack,1,11,Switchcraft,https://www.switchcraft.com/1-4-mono-2-conductor-jack-w-nut-and-washer-open-circuit/11/,"6.35mm TS,2conductors,solder lugs,panel mount,nut/washer included. Maximum panel thickness0.156in=3.9624mm. Mount outside the antenna reservation. Final panel location/body/plug sweep must be physically checked."
+J2 cable housing,1,M20-1060200,Harwin,https://www.harwin.com/products/M20-1060200,"2position single-row2.54mm;mates0.64mm square pins.5.28x2.50x14mm housing, unpolarized. Mark TIP/GND and maintain orientation. Housing height/wire bend affects enclosure."
+J2 crimp contacts,2,M20-1180046,Harwin,https://www.harwin.com/products/M20-1180046,"Loose tin female contacts,22-30AWG;fits M20-106 housing. Use specified contact crimp tooling/qualified cable assembly."
+Battery,1,258,Adafruit,https://www.adafruit.com/product/258,Existing protected1S LiPo1200mAh;nominal62x34x5mm. User confirms physical polarity/fit NOT checked. Not included in PCB BOM/CPL.

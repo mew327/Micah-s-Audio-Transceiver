@@ -1,0 +1,26 @@
+ref,x_mm,y_mm,drill_mm,process
+U1,105.636,127.178,0.2,resin filled/copper capped
+U1,106.836,127.178,0.2,resin filled/copper capped
+U1,108.036,127.178,0.2,resin filled/copper capped
+U1,109.236,127.178,0.2,resin filled/copper capped
+U1,105.636,125.978,0.2,resin filled/copper capped
+U1,106.836,125.978,0.2,resin filled/copper capped
+U1,108.036,125.978,0.2,resin filled/copper capped
+U1,109.236,125.978,0.2,resin filled/copper capped
+U1,105.636,124.778,0.2,resin filled/copper capped
+U1,106.836,124.778,0.2,resin filled/copper capped
+U1,108.036,124.778,0.2,resin filled/copper capped
+U1,109.236,124.778,0.2,resin filled/copper capped
+U1,105.636,123.578,0.2,resin filled/copper capped
+U1,106.836,123.578,0.2,resin filled/copper capped
+U1,108.036,123.578,0.2,resin filled/copper capped
+U1,109.236,123.578,0.2,resin filled/copper capped
+U2,135.0,115.7,0.2,resin filled/copper capped
+U2,135.0,116.5,0.2,resin filled/copper capped
+U2,135.0,114.9,0.2,resin filled/copper capped
+U2,134.2,115.7,0.2,resin filled/copper capped
+U2,135.8,115.7,0.2,resin filled/copper capped
+U4,139.0,161.35,0.2,resin filled/copper capped
+U4,139.0,160.85,0.2,resin filled/copper capped
+U4,138.25,161.0,0.2,resin filled/copper capped
+U4,139.75,161.0,0.2,resin filled/copper capped

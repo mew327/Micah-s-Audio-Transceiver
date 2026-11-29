@@ -1,0 +1,293 @@
+{
+  "board_sha256": "d7da4ccc5c832dec294e78ee1cf907c4ea534e6ac611a7ce2f3acf9cf747d867",
+  "receiver_source_sha256": "42aad0c8731b740cf5c5b9c4806aa7d82e01ce66ee78ccd184b97694545166b4",
+  "footprint_count": 75,
+  "pad_net_checks": 289,
+  "shared_footprints_unchanged_position_rotation": 59,
+  "retained_track_via_geometry_checks": 526,
+  "new_track_via_count": 99,
+  "all_zone_boundaries_preserved": true,
+  "special_C25_Y2_returns": [
+    {
+      "xy": [
+        106.244,
+        117.712
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        118.312
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        106.794,
+        117.112
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    },
+    {
+      "xy": [
+        102.032,
+        119.441
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      }
+    }
+  ],
+  "new_vias": [
+    {
+      "net": "+3V3",
+      "xy": [
+        138.5,
+        117.8
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "+3V3",
+      "xy": [
+        154.8,
+        115.7
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "+3V3",
+      "xy": [
+        143.5,
+        114.3
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "+3V3",
+      "xy": [
+        150.8,
+        113.0
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        154.1,
+        111.0
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        137.55,
+        118.25
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        168.0,
+        114.4
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        162.0,
+        114.4
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        172.8,
+        113.675
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        147.425,
+        110.8
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        165.0,
+        114.4
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        169.5,
+        102.95
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        155.5,
+        111.95
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "GND",
+      "xy": [
+        143.5,
+        110.5
+      ],
+      "contacts": {
+        "In1.Cu": 24,
+        "In2.Cu": 0,
+        "B.Cu": 24
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "ADC_IN1P",
+      "xy": [
+        135.0,
+        118.275
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "ADC_IN1P",
+      "xy": [
+        145.0,
+        117.0
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "/Guitar input/VBIAS",
+      "xy": [
+        157.325,
+        105.5
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    },
+    {
+      "net": "/Guitar input/VBIAS",
+      "xy": [
+        160.5,
+        115.5
+      ],
+      "contacts": {
+        "In1.Cu": 0,
+        "In2.Cu": 0,
+        "B.Cu": 0
+      },
+      "tenting": "front/back"
+    }
+  ],
+  "native_drc": "0 violations / 0 unconnected / 0 schematic parity issues"
+}

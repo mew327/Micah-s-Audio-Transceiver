@@ -1,0 +1,544 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T19:54:21",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "Guitar_Receiver_v3.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of C4 on F.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 105.775
+                    },
+                    "uuid": "69e0ce84-1ce3-4829-a004-82efa6752daf"
+                },
+                {
+                    "description": "Track [+3V3] on F.Cu, length 0.8250 mm",
+                    "pos": {
+                        "x": 137.75,
+                        "y": 115.25
+                    },
+                    "uuid": "19c98e8c-a6f1-43cb-8c4f-3f68bc9b2202"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [+3V3] on In1.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 103.0
+                    },
+                    "uuid": "9344bfaf-ef04-406f-9be3-dd7d37fb733f"
+                },
+                {
+                    "description": "Track [+3V3] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 102.0
+                    },
+                    "uuid": "3f88b805-a3cc-4b46-9e93-0cb1fe8433ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 105.0
+                    },
+                    "uuid": "b193e6d1-b84c-4b3e-90b4-c87f7c7bee54"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of C4 on F.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 105.775
+                    },
+                    "uuid": "69e0ce84-1ce3-4829-a004-82efa6752daf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [+3V3] on In1.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 103.0
+                    },
+                    "uuid": "9344bfaf-ef04-406f-9be3-dd7d37fb733f"
+                },
+                {
+                    "description": "Track [+3V3] on In2.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 104.0
+                    },
+                    "uuid": "37fcbf25-4991-422e-b221-cb7bfc063ce2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [+3V3] on In2.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 104.0
+                    },
+                    "uuid": "37fcbf25-4991-422e-b221-cb7bfc063ce2"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 105.0
+                    },
+                    "uuid": "b193e6d1-b84c-4b3e-90b4-c87f7c7bee54"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 155.0,
+                        "y": 107.0
+                    },
+                    "uuid": "e12d28c6-d3e1-47ac-b1b6-31406c12cc7d"
+                },
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 105.0
+                    },
+                    "uuid": "b193e6d1-b84c-4b3e-90b4-c87f7c7bee54"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 1.6000 mm",
+                    "pos": {
+                        "x": 140.45,
+                        "y": 110.6
+                    },
+                    "uuid": "845a05f7-673b-484f-b26f-e52f63265132"
+                },
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 104.225
+                    },
+                    "uuid": "782c3b20-cede-4fde-932b-5b17e60513e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Track [+3V3] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 102.0
+                    },
+                    "uuid": "3f88b805-a3cc-4b46-9e93-0cb1fe8433ba"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 155.0,
+                        "y": 107.0
+                    },
+                    "uuid": "e12d28c6-d3e1-47ac-b1b6-31406c12cc7d"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 105.0
+                    },
+                    "uuid": "b193e6d1-b84c-4b3e-90b4-c87f7c7bee54"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Track [+3V3] on In1.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 103.0
+                    },
+                    "uuid": "9344bfaf-ef04-406f-9be3-dd7d37fb733f"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Track [+3V3] on In2.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 104.0
+                    },
+                    "uuid": "37fcbf25-4991-422e-b221-cb7bfc063ce2"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of C4 on F.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 105.775
+                    },
+                    "uuid": "69e0ce84-1ce3-4829-a004-82efa6752daf"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 104.225
+                    },
+                    "uuid": "782c3b20-cede-4fde-932b-5b17e60513e9"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated components excluded')",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 105.0
+                    },
+                    "uuid": "4b55f1a6-319b-46ad-9ba9-82a9a4897cff"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3] on F.Cu, length 0.6750 mm",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 112.475
+                    },
+                    "uuid": "14ab4ed8-b56b-4a43-92bb-d0a0af1ddd68"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 102.0
+                    },
+                    "uuid": "3f88b805-a3cc-4b46-9e93-0cb1fe8433ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 155.0,
+                        "y": 107.0
+                    },
+                    "uuid": "e12d28c6-d3e1-47ac-b1b6-31406c12cc7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3] on B.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 105.0
+                    },
+                    "uuid": "b193e6d1-b84c-4b3e-90b4-c87f7c7bee54"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3] on In1.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 103.0
+                    },
+                    "uuid": "9344bfaf-ef04-406f-9be3-dd7d37fb733f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+3V3] on In2.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 104.0
+                    },
+                    "uuid": "37fcbf25-4991-422e-b221-cb7bfc063ce2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.9250 mm",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 110.925
+                    },
+                    "uuid": "cf62cb93-b45d-44c8-9538-71c5de672c38"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Receiver_v3'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 104.5,
+                        "y": 158.5
+                    },
+                    "uuid": "5dcbae96-60f0-4b5a-b2c8-b8abbf56c708"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Audio_Transceiver_TI_Candidates'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 115.7
+                    },
+                    "uuid": "65e98918-2414-4e83-8fba-5c29c5d7dec5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Receiver_v3'",
+            "items": [
+                {
+                    "description": "Footprint AE1",
+                    "pos": {
+                        "x": 111.6466,
+                        "y": 110.0705
+                    },
+                    "uuid": "9118f4e9-923a-4605-9fe8-0d9ad80c6dd0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Audio_Transceiver_TI_Candidates'",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 161.0
+                    },
+                    "uuid": "9c479930-feca-4f94-a56e-57cdfbbf0cc8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Receiver_v3'",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 107.933,
+                        "y": 112.234
+                    },
+                    "uuid": "9d424861-4db4-4496-b2a6-f1439ddc03c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Receiver_v3'",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 107.933,
+                        "y": 114.714
+                    },
+                    "uuid": "ae70f425-0930-47b3-8ac4-ed155bb031a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Receiver_v3'",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 161.0,
+                        "y": 161.325
+                    },
+                    "uuid": "c0771784-c662-4ef9-b293-daebbddee853"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Audio_Transceiver'",
+            "items": [
+                {
+                    "description": "Footprint L2",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 157.3
+                    },
+                    "uuid": "d45235e5-8162-4bbe-a8e0-d8bcdb2a892d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

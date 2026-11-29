@@ -1,0 +1,10 @@
+Layer,Type,Thickness_mm,Notes
+F.Mask,Solder mask,0.01,Nominal modeling thickness
+F.Cu,Finished copper,0.035,1 oz finished target
+F.Cu-In1.Cu,Pressed dielectric,0.09,Dk4.3 model; requested maximum0.095mm
+In1.Cu,Copper,0.035,Ground reference
+In1.Cu-In2.Cu,Core,1.26,Actual material to be confirmed
+In2.Cu,Copper,0.035,Signals/local power
+In2.Cu-B.Cu,Pressed dielectric,0.09,Requested maximum0.095mm
+B.Cu,Finished copper,0.035,Ground with documented exceptions
+B.Mask,Solder mask,0.01,Nominal modeling thickness

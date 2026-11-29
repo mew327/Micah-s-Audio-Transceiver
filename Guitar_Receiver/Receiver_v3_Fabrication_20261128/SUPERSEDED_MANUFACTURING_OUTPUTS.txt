@@ -1,0 +1,1 @@
+SUPERSEDED: receiver now77x66mm with a full-width rectangular antenna reservation. Use Receiver_v3_FullWidth_20261128/Receiver_v3_FullWidth_PCBWay_20261128.zip; earlier77x65mm Gerbers/ZIPs are historical.

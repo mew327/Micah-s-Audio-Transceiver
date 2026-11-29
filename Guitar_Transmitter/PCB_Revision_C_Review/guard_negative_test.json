@@ -1,0 +1,289 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T18:56:03",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "Guard_Negative_Test.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 107.54
+                    },
+                    "uuid": "5f9ef0c1-0e88-4ff7-9692-1a8b07a9149b"
+                },
+                {
+                    "description": "Zone 'GND_IN1' [GND] on In1.Cu, priority 0",
+                    "pos": {
+                        "x": 100.01,
+                        "y": 100.0
+                    },
+                    "uuid": "bed7e536-6e83-414c-8f78-4a0eb664f5ca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/CODEC_SCL] on F.Cu, length 5.1500 mm",
+                    "pos": {
+                        "x": 110.35,
+                        "y": 116.7
+                    },
+                    "uuid": "eb80a90b-8a07-4f30-aba4-fe8f0bd76406"
+                },
+                {
+                    "description": "Track [/CODEC_SCL] on F.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 101.0
+                    },
+                    "uuid": "003a46d0-68a5-4736-9c65-b9c77aec1b73"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/CODEC_SCL] on F.Cu, length 1.3000 mm",
+                    "pos": {
+                        "x": 131.8,
+                        "y": 114.45
+                    },
+                    "uuid": "daa77fc3-713d-4996-b871-c2250d1330eb"
+                },
+                {
+                    "description": "Via [/CODEC_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 105.0
+                    },
+                    "uuid": "47903c59-86b1-4f5b-a114-503be0ed0582"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [/CODEC_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 105.0
+                    },
+                    "uuid": "47903c59-86b1-4f5b-a114-503be0ed0582"
+                },
+                {
+                    "description": "Track [/CODEC_SCL] on In2.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 105.0
+                    },
+                    "uuid": "88287343-b74e-4bdb-9666-2ceb002308bd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/Guitar input/GUITAR_TIP] on F.Cu, length 3.5000 mm",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 113.0
+                    },
+                    "uuid": "9e84641b-e617-45da-b1f2-db03f28c28bc"
+                },
+                {
+                    "description": "PTH pad 1 [/Guitar input/GUITAR_TIP] of J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 105.0
+                    },
+                    "uuid": "1de2e0e4-486f-4453-a718-6bacf75205e4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Track [/CODEC_SCL] on F.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 101.0
+                    },
+                    "uuid": "003a46d0-68a5-4736-9c65-b9c77aec1b73"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Via [/CODEC_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 105.0
+                    },
+                    "uuid": "47903c59-86b1-4f5b-a114-503be0ed0582"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "Track [/CODEC_SCL] on In2.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 105.0
+                    },
+                    "uuid": "88287343-b74e-4bdb-9666-2ceb002308bd"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/Guitar input/GUITAR_TIP] of J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 105.0
+                    },
+                    "uuid": "1de2e0e4-486f-4453-a718-6bacf75205e4"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated copper excluded')",
+            "items": [
+                {
+                    "description": "PTH pad 2 [GND] of J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 107.54
+                    },
+                    "uuid": "5f9ef0c1-0e88-4ff7-9692-1a8b07a9149b"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed (rule 'Antenna rectangle: unrelated components excluded')",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 173.0,
+                        "y": 105.0
+                    },
+                    "uuid": "cc53208b-2142-430f-a184-83627d4a345e"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/CODEC_SCL] on F.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 101.0
+                    },
+                    "uuid": "003a46d0-68a5-4736-9c65-b9c77aec1b73"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/CODEC_SCL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 105.0
+                    },
+                    "uuid": "47903c59-86b1-4f5b-a114-503be0ed0582"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/CODEC_SCL] on In2.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 105.0
+                    },
+                    "uuid": "88287343-b74e-4bdb-9666-2ceb002308bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

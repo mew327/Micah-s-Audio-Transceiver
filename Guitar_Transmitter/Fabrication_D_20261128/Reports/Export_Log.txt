@@ -1,0 +1,30 @@
+20:14:57: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+20:14:57: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-F_Cu.gtl'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-In1_Cu.g1'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-In2_Cu.g2'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-B_Cu.gbl'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-F_Paste.gtp'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-B_Paste.gbp'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-F_Silkscreen.gto'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-B_Silkscreen.gbo'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-F_Mask.gts'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-B_Mask.gbs'.
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Gerbers\Guitar_Transmitter-Edge_Cuts.gm1'.
+20:14:58: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+20:14:58: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+Created file 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Drills\Guitar_Transmitter-PTH.drl'
+Created file 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Drills\Guitar_Transmitter-NPTH.drl'
+Created file 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Drills\Guitar_Transmitter-PTH-drl_map.pdf'.
+Created file 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Drills\Guitar_Transmitter-NPTH-drl_map.pdf'.
+Done.
+20:14:58: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+20:14:58: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+Successfully created IPC-D-356 file
+20:14:59: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+20:14:59: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+Wrote position data to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Placement.csv'.
+20:14:59: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+20:14:59: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 5: Access is denied.)
+Plotted to 'C:\Users\mattw\Documents\ChatGPT\Micah's Audio Transceiver\Transmitter_Fabrication_20261128\Manufacturing\Schematic.pdf'.
+Done.

@@ -1,0 +1,30 @@
+[
+  {
+    "Name": "Guitar_Receiver_v3.kicad_pcb",
+    "Hash": "42aad0c8731b740cf5c5b9c4806aa7d82e01ce66ee78ccd184b97694545166b4"
+  },
+  {
+    "Name": "Guitar_Receiver_v3.kicad_sch",
+    "Hash": "e8267a1b3628615fc79c03fb37c5eea2ddc87b9e9dc49773100bfd54d0ecf4ea"
+  },
+  {
+    "Name": "Guitar_Receiver_v3.kicad_pro",
+    "Hash": "2b0522c0b4a20fb4296c2d5fa9c793bf421a55b14da1a1d16bc8ff2e17910041"
+  },
+  {
+    "Name": "Guitar_Receiver_v3.kicad_dru",
+    "Hash": "3ad7bc73b99e222474fffea718b03c62f45165d3eb0eb6c8ed0f52c56f0bb503"
+  },
+  {
+    "Name": "fp-lib-table",
+    "Hash": "0f06bef7e38a528382ad47d610e47218dad53361d99e52794df9bb593b47cdf1"
+  },
+  {
+    "Name": "sym-lib-table",
+    "Hash": "95acab7adbade8b7b2ffc7d9d554132005158b8aafc605f93b2110193ae32f49"
+  },
+  {
+    "Name": "Receiver_v3.kicad_sym",
+    "Hash": "a8df5c326b3b387cc9c60598c3419129665ad8140bca7eca047a8528dbed4c02"
+  }
+]

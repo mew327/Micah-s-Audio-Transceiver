@@ -1,0 +1,4 @@
+TRANSMITTER REVISION C — ENGINEERING REVIEW OUTPUTS ONLY, NOT AN ORDER RELEASE.
+77 x66mm; full-width rectangleX100..177/Y99..110.0705 on all copper layers. Keep AE1/dedicated feed/ground geometry as supplied; no balancing copper in antenna region.
+Existing custom1.6mm stackup with90um outer dielectric model,50ohm RF feed and25 resin-filled/copper-capped exposed-pad holes remains subject to supplier acceptance. See requested stackup and filled-hole coordinate CSV. Other vias tented both faces.
+Exact new passive MPNs, film-capacitor body/lead tolerances, panel jack/header selection and physical fit remain open. No transmitter assembly BOM or fabrication approval is implied. Complete its procurement/manufacturing review before ordering. Native DRC/ERC and this rectangle review do not validate RF/audio/power behavior.
